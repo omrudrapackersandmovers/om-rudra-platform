@@ -7,23 +7,34 @@ let preference;
 try { preference = localStorage.getItem(storageKey); } catch { /* Storage can be unavailable. */ }
 let theme = preference === "dark" || preference === "light" ? preference : systemTheme.matches ? "dark" : "light";
 
-function applyTheme() {
+let transitionTimeout = null;
+
+function applyTheme(withTransition = false) {
+  if (withTransition) {
+    document.documentElement.classList.add("theme-transitioning");
+    if (transitionTimeout) clearTimeout(transitionTimeout);
+    transitionTimeout = setTimeout(() => {
+      document.documentElement.classList.remove("theme-transitioning");
+      transitionTimeout = null;
+    }, 350);
+  }
   document.documentElement.dataset.theme = theme;
   document.documentElement.style.colorScheme = theme;
   listeners.forEach(listener => listener());
 }
-applyTheme();
+applyTheme(false);
+
 systemTheme.addEventListener("change", () => {
   if (preference !== "light" && preference !== "dark") {
     theme = systemTheme.matches ? "dark" : "light";
-    applyTheme();
+    applyTheme(true);
   }
 });
 window.addEventListener("storage", event => {
   if (event.key !== storageKey && event.key !== null) return;
   preference = event.newValue;
   theme = preference === "dark" || preference === "light" ? preference : systemTheme.matches ? "dark" : "light";
-  applyTheme();
+  applyTheme(true);
 });
 
 function subscribe(listener) {
@@ -32,10 +43,13 @@ function subscribe(listener) {
 }
 export function useTheme() {
   const currentTheme = useSyncExternalStore(subscribe, () => theme);
-  return { theme: currentTheme, toggleTheme() {
-    theme = theme === "dark" ? "light" : "dark";
-    preference = theme;
-    try { localStorage.setItem(storageKey, theme); } catch { /* Keep the session preference. */ }
-    applyTheme();
-  } };
+  return {
+    theme: currentTheme,
+    toggleTheme(withTransition = true) {
+      theme = theme === "dark" ? "light" : "dark";
+      preference = theme;
+      try { localStorage.setItem(storageKey, theme); } catch { /* Keep the session preference. */ }
+      applyTheme(withTransition);
+    }
+  };
 }

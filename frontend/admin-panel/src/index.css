@@ -37,6 +37,58 @@
   }
 }
 
+/* Soft brand-colored light behind the admin surfaces with smooth transition */
+@media screen {
+  .admin-ambient {
+    position: relative;
+    background-color: #faf6f7;
+    transition: background-color 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .admin-ambient::before,
+  .admin-ambient::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    transition: opacity 350ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .admin-ambient::before {
+    background-image:
+      radial-gradient(circle, rgba(181, 27, 53, 0.11) 0.8px, transparent 1px),
+      radial-gradient(ellipse at 100% 0%, rgba(239, 100, 131, 0.18), transparent 60%),
+      radial-gradient(ellipse at 15% 100%, rgba(249, 154, 174, 0.16), transparent 65%),
+      linear-gradient(135deg, #faf8fb 0%, #fffafb 40%, #fbe5eb 100%);
+    background-size: 24px 24px, 100% 100%, 100% 100%, 100% 100%;
+    opacity: 1;
+  }
+
+  .admin-ambient::after {
+    background-color: #10101c;
+    background-image:
+      radial-gradient(circle, rgba(249, 154, 174, 0.12) 0.8px, transparent 1px),
+      radial-gradient(ellipse at 100% 0%, rgba(181, 27, 53, 0.20), transparent 60%),
+      radial-gradient(ellipse at 15% 100%, rgba(123, 23, 41, 0.16), transparent 65%),
+      linear-gradient(135deg, #0b101e 0%, #17121e 50%, #2b1520 100%);
+    background-size: 24px 24px, 100% 100%, 100% 100%, 100% 100%;
+    opacity: 0;
+  }
+
+  [data-theme="dark"] .admin-ambient {
+    background-color: #10101c;
+  }
+
+  [data-theme="dark"] .admin-ambient::before {
+    opacity: 0;
+  }
+
+  [data-theme="dark"] .admin-ambient::after {
+    opacity: 1;
+  }
+}
+
 /* Touch momentum and clean scrollbars for mobile & desktop pill tabs */
 .no-scrollbar::-webkit-scrollbar,
 .scrollbar-none::-webkit-scrollbar {
@@ -118,3 +170,95 @@
 :root { --admin-chart-grid: #e2e8f0; }
 @media screen { :root[data-theme="dark"] { --admin-chart-grid: #334155; background: #020617; color: #e2e8f0; } }
 @media print { :root { color-scheme: light !important; } }
+
+/* A quiet rose surface with a crisp brand marker for the current destination. */
+.sidebar-menu-active {
+  color: var(--color-brand-700);
+  background: linear-gradient(110deg, #ffe1e7 0%, #fff1f3 65%, #fff8fa 100%);
+  box-shadow: inset 0 0 0 1px rgba(181, 27, 53, 0.08), 0 3px 10px rgba(181, 27, 53, 0.06);
+  position: relative;
+}
+
+.sidebar-menu-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 25%;
+  bottom: 25%;
+  width: 3px;
+  border-radius: 999px;
+  background: var(--color-brand-600);
+}
+
+[data-theme="dark"] .sidebar-menu-active {
+  color: var(--color-brand-200);
+  background: linear-gradient(110deg, #4b1524 0%, #301c2a 100%);
+  box-shadow: inset 0 0 0 1px rgba(249, 154, 174, 0.15);
+}
+
+/* Let taller windows breathe while keeping compact navigation on short screens. */
+@media screen and (min-height: 800px) {
+  .sidebar-navigation-section > a {
+    padding-top: 0.625rem;
+    padding-bottom: 0.625rem;
+  }
+}
+
+/* Smooth theme transition with Tailwind CSS (fallback) */
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, box-shadow !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 350ms !important;
+  transition-delay: 0s !important;
+}
+
+/* Smooth corner-to-full-page ripple transition using View Transitions */
+::view-transition-group(root) {
+  animation-duration: 600ms;
+}
+
+html.theme-view-transition,
+html.theme-view-transition *,
+html.theme-view-transition *::before,
+html.theme-view-transition *::after {
+  transition: none !important;
+}
+
+html.theme-view-transition::view-transition-old(root),
+html.theme-view-transition::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+  display: block;
+}
+
+html.theme-view-transition::view-transition-old(root) {
+  z-index: 1;
+}
+
+html.theme-view-transition::view-transition-new(root) {
+  z-index: 99999;
+  animation: theme-corner-spread 600ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes theme-corner-spread {
+  0% {
+    clip-path: circle(0px at var(--theme-origin-x, 100%) var(--theme-origin-y, 0px));
+  }
+  100% {
+    clip-path: circle(var(--theme-origin-radius, 150vmax) at var(--theme-origin-x, 100%) var(--theme-origin-y, 0px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-transitioning,
+  html.theme-transitioning *,
+  html.theme-transitioning *::before,
+  html.theme-transitioning *::after,
+  html.theme-view-transition::view-transition-new(root) {
+    transition: none !important;
+    animation: none !important;
+  }
+}

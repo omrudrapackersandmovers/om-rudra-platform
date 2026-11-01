@@ -417,202 +417,251 @@ const LeadsList = () => {
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-          {filteredLeads.map((lead) => (
-            <div
-              key={lead.id}
-              className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 p-4 sm:p-5 shadow-2xs hover:shadow-md hover:border-brand-400 transition-all flex flex-col justify-between space-y-3.5 group"
-            >
-              <div>
-                {/* Row 1: Lead ID & Status Badge */}
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-xs font-bold text-brand-600 dark:text-brand-300 bg-brand-50 dark:bg-brand-950 border border-brand-200/60 dark:border-brand-800/60 px-2 py-0.5 rounded-md">
-                    Lead #{lead.id}
-                  </span>
-                  <div className="shrink-0">{getStatusBadge(lead.status)}</div>
-                </div>
+          {filteredLeads.map((lead) => {
+            const existingQuote = findQuoteForLead(lead);
+            const isNew = lead.status === "new";
+            const isImmediate =
+              lead.timeline?.toLowerCase().includes("immediate") ||
+              lead.timeline?.toLowerCase().includes("today");
 
-                {/* Row 2: Customer Name */}
-                <div className="mt-2">
-                  <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-slate-100 leading-snug truncate group-hover:text-brand-600 dark:group-hover:text-brand-300 transition-colors">
-                    {lead.name}
-                  </h3>
-
-                  {/* Row 3: Phone and Email */}
-                  <div className="flex flex-col sm:flex-row sm:items-center gap-x-3 gap-y-1 mt-1 text-xs text-slate-600 dark:text-slate-300">
-                    <div className="flex items-center gap-1">
-                      <Phone className="w-3 h-3 text-slate-400 shrink-0" />
-                      <span className="font-mono font-medium">{lead.phone}</span>
-                      <button
-                        onClick={() => copyToClipboard(lead.phone, `phone-${lead.id}`)}
-                        className="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 p-0.5 rounded cursor-pointer transition-colors"
-                        title="Copy phone number"
-                      >
-                        {copiedPhoneId === `phone-${lead.id}` ? (
-                          <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-300" />
-                        ) : (
-                          <Copy className="w-3.5 h-3.5" />
-                        )}
-                      </button>
+            return (
+              <div
+                key={lead.id}
+                className={`bg-white dark:bg-slate-900 rounded-2xl border p-4 sm:p-5 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between space-y-3 group ${
+                  isNew
+                    ? "border-rose-300 dark:border-rose-900/60 ring-1 ring-rose-500/20"
+                    : "border-slate-200/80 dark:border-slate-700/80 hover:border-slate-300 dark:hover:border-slate-600"
+                }`}
+              >
+                <div>
+                  {/* Row 1: Header (Lead ID, Date & Status) */}
+                  <div className="flex items-center justify-between gap-2 pb-2.5 border-b border-slate-100 dark:border-slate-800">
+                    <div className="flex items-center gap-2 min-w-0">
+                      <span className="font-mono text-xs font-bold text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-md shrink-0">
+                        Lead #{lead.id}
+                      </span>
+                      <span className="text-[11px] text-slate-400 dark:text-slate-500 truncate">
+                        {formatLeadDate(lead.createdAt)}
+                      </span>
                     </div>
 
-                    {lead.email && (
-                      <div className="flex items-center gap-1 text-slate-500 dark:text-slate-400 min-w-0 max-w-full">
-                        <span className="hidden sm:inline text-slate-300">•</span>
-                        <Mail className="w-3 h-3 text-slate-400 shrink-0" />
-                        <a
-                          href={`mailto:${lead.email}`}
-                          className="text-xs text-slate-600 dark:text-slate-300 hover:text-brand-600 dark:hover:text-brand-300 hover:underline truncate max-w-[200px] sm:max-w-[240px]"
-                          title={`Email ${lead.email}`}
-                        >
-                          <span className="truncate">{lead.email}</span>
-                        </a>
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <div>{getStatusBadge(lead.status)}</div>
+                      <LeadDeleteButton lead={lead} iconOnly={true} />
+                    </div>
+                  </div>
+
+                  {/* Row 2: Customer Name & Contact */}
+                  <div className="mt-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <button
+                        type="button"
+                        onClick={() => navigate(`/leads/${lead.id}`)}
+                        className="text-left font-bold text-base text-slate-900 dark:text-slate-100 hover:text-brand-600 dark:hover:text-brand-300 transition-colors truncate cursor-pointer"
+                        title={`View lead details for ${lead.name}`}
+                      >
+                        {lead.name}
+                      </button>
+
+                      {lead.customerId && (
                         <button
-                          onClick={() => copyToClipboard(lead.email, `email-${lead.id}`)}
-                          className="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 p-0.5 rounded cursor-pointer transition-colors shrink-0"
-                          title="Copy email address"
+                          type="button"
+                          onClick={() => navigate(`/customers/${lead.customerId}`)}
+                          title="View customer profile & booking history"
+                          className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-300 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-md transition-colors cursor-pointer shrink-0"
                         >
-                          {copiedPhoneId === `email-${lead.id}` ? (
+                          <span>History</span>
+                          <ArrowRight className="w-2.5 h-2.5" />
+                        </button>
+                      )}
+                    </div>
+
+                    {/* Phone & Email line */}
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1 text-xs text-slate-600 dark:text-slate-300">
+                      <div className="flex items-center gap-1">
+                        <Phone className="w-3 h-3 text-slate-400 shrink-0" />
+                        <span className="font-mono font-medium">{lead.phone}</span>
+                        <button
+                          type="button"
+                          onClick={() => copyToClipboard(lead.phone, `phone-${lead.id}`)}
+                          className="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 p-0.5 rounded cursor-pointer transition-colors"
+                          title="Copy phone number"
+                        >
+                          {copiedPhoneId === `phone-${lead.id}` ? (
                             <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-300" />
                           ) : (
                             <Copy className="w-3.5 h-3.5" />
                           )}
                         </button>
                       </div>
+
+                      {lead.email && (
+                        <div className="flex items-center gap-1 text-slate-400 min-w-0 max-w-[200px]">
+                          <span className="text-slate-300 dark:text-slate-600">•</span>
+                          <Mail className="w-3 h-3 text-slate-400 shrink-0" />
+                          <a
+                            href={`mailto:${lead.email}`}
+                            className="text-xs text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-300 hover:underline truncate"
+                            title={`Email ${lead.email}`}
+                          >
+                            <span className="truncate">{lead.email}</span>
+                          </a>
+                        </div>
+                      )}
+                    </div>
+                  </div>
+
+                  {/* Unified Move Details Box */}
+                  <div className="mt-3 bg-slate-50/70 dark:bg-slate-950/60 border border-slate-200/60 dark:border-slate-800/80 rounded-xl p-3 space-y-2.5">
+                    {/* Route line */}
+                    <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-800 dark:text-slate-200 min-w-0">
+                      <MapPin className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400 shrink-0" />
+                      <span className="truncate" title={lead.movingFrom}>{lead.movingFrom}</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                      <span className="truncate text-brand-700 dark:text-brand-300 font-bold" title={lead.movingTo}>{lead.movingTo}</span>
+                    </div>
+
+                    {/* Service, Move Type & Timeline pills from form */}
+                    <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+                      <span className="bg-white dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200/70 dark:border-slate-700/70 font-medium text-slate-700 dark:text-slate-300">
+                        📦 {lead.service || "Home Shifting"}
+                      </span>
+                      {lead.moveType && (
+                        <span className="bg-white dark:bg-slate-900 px-2 py-0.5 rounded-md border border-slate-200/70 dark:border-slate-700/70 font-medium text-slate-700 dark:text-slate-300">
+                          🚚 {lead.moveType}
+                        </span>
+                      )}
+                      <span
+                        className={`px-2 py-0.5 rounded-md font-medium border ${
+                          isImmediate
+                            ? "bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border-rose-200/70 dark:border-rose-800/70"
+                            : "bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700/70"
+                        }`}
+                      >
+                        ⏱️ {lead.timeline || "Within a week"}
+                      </span>
+                    </div>
+
+                    {/* Home / Move Size from form */}
+                    {lead.notes && (
+                      <div className="pt-2 border-t border-slate-200/50 dark:border-slate-800/60 text-xs">
+                        <span className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                          Move size:
+                        </span>
+                        <p className="mt-0.5 line-clamp-2 leading-relaxed text-slate-800 dark:text-slate-200 font-medium">
+                          {lead.notes}
+                        </p>
+                      </div>
                     )}
                   </div>
                 </div>
 
-                {/* Route & Cargo Specs */}
-                <div className="mt-3 bg-slate-50/80 dark:bg-slate-950/80 border border-slate-100 dark:border-slate-800 rounded-xl p-3 space-y-2">
-                  <div className="flex items-center gap-2 text-xs font-semibold text-slate-800 dark:text-slate-100">
-                    <MapPin className="w-3.5 h-3.5 text-brand-600 dark:text-brand-300 shrink-0" />
-                    <span className="truncate">{lead.movingFrom}</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-                    <span className="text-brand-900 dark:text-brand-300 truncate">{lead.movingTo}</span>
-                  </div>
+                {/* Bottom Action Area: Clean & Decisive */}
+                <div className="space-y-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+                  {/* Primary Decision Action Bar */}
+                  {!lead.deletedAt && (
+                    <div className="flex items-center gap-1.5">
+                      <a
+                        href={`tel:${lead.phone}`}
+                        className="inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-emerald-50 dark:bg-emerald-950/60 hover:bg-emerald-100 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/70 rounded-xl text-xs font-semibold transition-colors shrink-0"
+                        title={`Call ${lead.name}`}
+                      >
+                        <Phone className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
+                        <span>Call</span>
+                      </a>
 
-                  <div className="flex flex-wrap items-center gap-2 text-[11px] text-slate-500 dark:text-slate-400 pt-1 border-t border-slate-200/60 dark:border-slate-700/60">
-                    <span className="bg-white dark:bg-slate-900 px-2 py-0.5 rounded border border-slate-200/70 dark:border-slate-700/70 font-medium text-slate-700 dark:text-slate-200">
-                      📦 {lead.service || "Shifting"}
-                    </span>
-                    <span className="bg-white dark:bg-slate-900 px-2 py-0.5 rounded border border-slate-200/70 dark:border-slate-700/70 font-medium text-slate-700 dark:text-slate-200">
-                      ⏱️ {lead.timeline || "Immediate"}
-                    </span>
-                    <span className="text-[10px] text-slate-400 ml-auto">
-                      {formatLeadDate(lead.createdAt)}
-                    </span>
-                  </div>
-                </div>
+                      <a
+                        href={`https://wa.me/91${lead.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+                          `Hello ${lead.name}, greetings from ${companyName}! We received your shifting inquiry for ${lead.movingFrom} to ${lead.movingTo}. How can we assist you with best rates today?`
+                        )}`}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center justify-center gap-1 px-2.5 py-2 bg-green-50 dark:bg-green-950/60 hover:bg-green-100 dark:hover:bg-green-900/60 text-green-700 dark:text-green-300 border border-green-200/70 dark:border-green-800/70 rounded-xl text-xs font-semibold transition-colors shrink-0"
+                        title="Chat on WhatsApp"
+                      >
+                        <MessageSquare className="w-3.5 h-3.5 text-green-600 dark:text-green-400" />
+                        <span>WhatsApp</span>
+                      </a>
 
-                {/* Optional Customer Notes */}
-                {lead.notes && (
-                  <p className="mt-2.5 text-xs text-slate-600 dark:text-slate-300 bg-amber-50/80 dark:bg-amber-950/80 border border-amber-200/60 dark:border-amber-800/60 p-2.5 rounded-xl">
-                    <span className="font-semibold text-amber-800 dark:text-amber-300">Note: </span>
-                    {lead.notes}
-                  </p>
-                )}
-              </div>
-
-              <div className="flex items-center justify-between">{lead.customerId && <button onClick={()=>navigate(`/customers/${lead.customerId}`)} title="View all enquiries and documents for this customer" className="cursor-pointer text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-300">Customer Profile & History</button>}<LeadDeleteButton lead={lead}/></div>
-              {/* Bottom Actions Area */}
-              <div className="space-y-2.5 pt-2 border-t border-slate-100 dark:border-slate-800">
-                {/* View This Lead and Its Documents */}
-                <button
-                  onClick={() => navigate(`/leads/${lead.id}`)}
-                  className="w-full flex items-center justify-center gap-1.5 py-2 px-3 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-semibold cursor-pointer transition-colors shadow-2xs"
-                >
-                  <TrendingUp className="w-3.5 h-3.5 text-brand-400" />
-                  <span>View Lead & Documents →</span>
-                </button>
-
-                {/* Communication & Conversion Buttons */}
-                {!lead.deletedAt && <div className="grid grid-cols-3 gap-1.5 sm:gap-2">
-                  <a
-                    href={`tel:${lead.phone}`}
-                    className="flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 px-1 sm:px-2 bg-emerald-50 dark:bg-emerald-950 hover:bg-emerald-100 dark:hover:bg-emerald-950 text-emerald-800 dark:text-emerald-300 font-semibold text-[11px] sm:text-xs rounded-xl transition-colors text-center border border-emerald-200/60 dark:border-emerald-800/60"
-                  >
-                    <Phone className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-300 shrink-0" />
-                    <span>Call</span>
-                  </a>
-
-                  <a
-                    href={`https://wa.me/91${lead.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
-                      `Hello ${lead.name}, greetings from ${companyName}! We received your shifting inquiry for ${lead.movingFrom} to ${lead.movingTo}. How can we assist you with best rates today?`
-                    )}`}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 px-1 sm:px-2 bg-green-50 dark:bg-green-950 hover:bg-green-100 dark:hover:bg-green-950 text-green-800 dark:text-green-300 font-semibold text-[11px] sm:text-xs rounded-xl transition-colors text-center border border-green-200/60 dark:border-green-800/60"
-                  >
-                    <MessageSquare className="w-3.5 h-3.5 text-green-600 dark:text-green-300 shrink-0" />
-                    <span className="truncate">WhatsApp</span>
-                  </a>
-
-                  {(() => {
-                    const existingQuote = findQuoteForLead(lead);
-                    if (existingQuote) {
-                      return (
+                      {existingQuote ? (
                         <button
+                          type="button"
                           onClick={() => navigate(`/quotes/${existingQuote.id}`)}
-                          className="flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 px-1 sm:px-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-[11px] sm:text-xs rounded-xl shadow-2xs transition-colors cursor-pointer text-center"
-                          title={`View Quotation ${existingQuote.quoteNumber}`}
+                          className="flex-1 inline-flex items-center justify-center gap-1 px-3 py-2 bg-slate-900 hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white rounded-xl text-xs font-semibold transition-colors shadow-2xs cursor-pointer min-w-0"
+                          title={`Open Quotation #${existingQuote.quoteNumber || existingQuote.id}`}
                         >
-                          <FileSpreadsheet className="w-3.5 h-3.5 shrink-0" />
-                          <span className="truncate">View Quote</span>
+                          <FileSpreadsheet className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                          <span className="truncate">
+                            {existingQuote.totalAmount
+                              ? `Quote ₹${Number(existingQuote.totalAmount).toLocaleString("en-IN")}`
+                              : "View Quote"}
+                          </span>
+                          <ArrowRight className="w-3 h-3 text-slate-400 ml-auto shrink-0" />
                         </button>
-                      );
-                    }
-                    return (
-                      <button
-                        onClick={() => {
-                          navigate(
-                            `/quotes/new?leadId=${lead.id}&name=${encodeURIComponent(
-                              lead.name
-                            )}&phone=${encodeURIComponent(
-                              lead.phone
-                            )}&email=${encodeURIComponent(
-                              lead.email || ""
-                            )}&from=${encodeURIComponent(
-                              lead.movingFrom
-                            )}&to=${encodeURIComponent(lead.movingTo)}&service=${encodeURIComponent(
-                              lead.service || ""
-                            )}&moveType=${encodeURIComponent(
-                              lead.moveType || ""
-                            )}&timeline=${encodeURIComponent(lead.timeline || "")}`
-                          );
-                        }}
-                        className="flex items-center justify-center gap-1.5 py-2 px-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold text-xs rounded-xl shadow-2xs transition-colors cursor-pointer text-center"
-                        title="Generate quotation for this inquiry"
-                      >
-                        <FileSpreadsheet className="w-3.5 h-3.5" />
-                        <span>Quote</span>
-                      </button>
-                    );
-                  })()}
-                </div>}
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            navigate(
+                              `/quotes/new?leadId=${lead.id}&name=${encodeURIComponent(
+                                lead.name
+                              )}&phone=${encodeURIComponent(
+                                lead.phone
+                              )}&email=${encodeURIComponent(
+                                lead.email || ""
+                              )}&from=${encodeURIComponent(
+                                lead.movingFrom
+                              )}&to=${encodeURIComponent(lead.movingTo)}&service=${encodeURIComponent(
+                                lead.service || ""
+                              )}&moveType=${encodeURIComponent(
+                                lead.moveType || ""
+                              )}&timeline=${encodeURIComponent(lead.timeline || "")}`
+                            );
+                          }}
+                          className="flex-1 inline-flex items-center justify-center gap-1 px-3 py-2 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-xs font-semibold transition-colors shadow-2xs cursor-pointer min-w-0"
+                          title="Generate quotation for this inquiry"
+                        >
+                          <Plus className="w-3.5 h-3.5 shrink-0" />
+                          <span className="truncate">Create Quote</span>
+                          <ArrowRight className="w-3 h-3 text-brand-200 ml-auto shrink-0" />
+                        </button>
+                      )}
+                    </div>
+                  )}
 
-                {/* Quick Status Pill Bar */}
-                <div className="flex items-center justify-between text-[11px] pt-1">
-                  <span className="text-slate-400 font-medium">Stage:</span>
-                  <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg">
-                    {["new", "contacted", "converted", "lost"].map((st) => (
-                      <button
-                        key={st}
-                        disabled={!!lead.deletedAt}
-                        onClick={() => handleUpdateStatus(lead.id, st)}
-                        className={`px-2 py-0.5 rounded-md capitalize font-medium transition-all ${
-                          lead.status === st
-                            ? "bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 shadow-2xs font-bold"
-                            : "text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-100"
-                        }`}
-                      >
-                        {st}
-                      </button>
-                    ))}
+                  {/* Pipeline Stage Bar & Details Link */}
+                  <div className="flex items-center justify-between text-[11px] pt-1">
+                    <div className="flex items-center gap-1 bg-slate-100 dark:bg-slate-800/80 p-0.5 rounded-lg">
+                      {["new", "contacted", "converted", "lost"].map((st) => (
+                        <button
+                          key={st}
+                          disabled={!!lead.deletedAt}
+                          onClick={() => handleUpdateStatus(lead.id, st)}
+                          className={`px-2 py-0.5 rounded-md capitalize font-medium transition-all cursor-pointer ${
+                            lead.status === st
+                              ? "bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 shadow-2xs font-bold"
+                              : "text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
+                          }`}
+                        >
+                          {st}
+                        </button>
+                      ))}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => navigate(`/leads/${lead.id}`)}
+                      className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-300 font-semibold cursor-pointer transition-colors"
+                      title="View complete inquiry & documents"
+                    >
+                      <span>Details</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </button>
                   </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       )}
 
