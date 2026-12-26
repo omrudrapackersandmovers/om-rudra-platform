@@ -1,9 +1,8 @@
 import { Suspense, useState, useEffect, useRef, useCallback } from "react";
-import { Outlet, NavLink, Link, useNavigate, useLocation } from "react-router";
+import { Outlet, NavLink, useNavigate, useLocation } from "react-router";
 import {
   Inbox,
   LayoutDashboard,
-  Bell,
   Smartphone,
   FileSpreadsheet,
   Truck,
@@ -24,6 +23,7 @@ import { useAuth } from "../../store/AuthContext";
 import { companyConfig } from "../../configs/company.config";
 import ThemeToggle from "./shared/components/ThemeToggle";
 import CommandPalette from "./shared/components/CommandPalette";
+import NotificationCenter from "./shared/components/NotificationCenter";
 import { useGetLeadsQuery } from "../../store/apiSlices/leadsApiSlice";
 import { useGetJobsQuery } from "../../store/apiSlices/jobsApiSlice";
 import AppExperience from "../../pwa/AppExperience";
@@ -405,7 +405,7 @@ const AdminPanelLayout = () => {
                 <Search className="w-4 h-4" />
               </button>
 
-              <Link to="/app" className="admin-app-alert-button" aria-label="App and notification settings" title="App & notifications"><Bell size={19} /></Link>
+              <NotificationCenter />
               <ThemeToggle />
               <div
                 className="w-10 h-10 rounded-full bg-brand-600 text-white font-bold text-xs flex items-center justify-center uppercase shadow-2xs shrink-0"
