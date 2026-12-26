@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "test:push": "node scripts/test-push.mjs",
     "test:emails": "node scripts/test-emails.mjs",
     "test:chat": "node scripts/test-chat.mjs",
     "dev": "wrangler dev",
@@ -17,10 +18,12 @@
   "dependencies": {
     "drizzle-orm": "^0.45.1",
     "hono": "^4.7.4",
+    "web-push": "^4.0.0",
     "zod": "^3.24.2"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260924.1",
+    "@types/web-push": "^3.6.4",
     "drizzle-kit": "^0.30.5",
     "esbuild": "^0.19.12",
     "miniflare": "^5.20260921.1-alpha",

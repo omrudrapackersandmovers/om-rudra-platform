@@ -1,0 +1,71 @@
+[
+  {
+    "route": "/pricing",
+    "status": 200,
+    "title": "Packers and Movers Charges: Local & Interstate Pricing | Om Rudra Packers and Movers",
+    "canonical": "https://omrudrapackersandmovers.com/pricing",
+    "pricingSections": [
+      {
+        "id": "pricing-local",
+        "present": true
+      },
+      {
+        "id": "pricing-interstate",
+        "present": true
+      },
+      {
+        "id": "pricing-vehicle",
+        "present": true
+      }
+    ],
+    "xRobots": null
+  },
+  {
+    "route": "/packers-movers-begusarai",
+    "status": 200,
+    "title": "Packers and Movers in Begusarai | Om Rudra Packers and Movers",
+    "canonical": "https://omrudrapackersandmovers.com/packers-movers-begusarai",
+    "regionalLinks": [
+      "/packers-movers-sitamarhi",
+      "/packers-movers-madhubani",
+      "/packers-movers-supaul",
+      "/packers-movers-kishanganj",
+      "/packers-movers-araria",
+      "/packers-movers-katihar",
+      "/packers-movers-munger",
+      "/packers-movers-lakhisarai"
+    ],
+    "xRobots": null
+  },
+  {
+    "route": "/packers-movers-arwal",
+    "status": 200,
+    "title": "Packers and Movers in Arwal | Om Rudra Packers and Movers",
+    "canonical": "https://omrudrapackersandmovers.com/packers-movers-arwal",
+    "regionalLinks": [
+      "/packers-movers-banka",
+      "/packers-movers-jamui",
+      "/packers-movers-khagaria",
+      "/packers-movers-saharsa",
+      "/packers-movers-madhepura",
+      "/packers-movers-dehri-on-sone",
+      "/packers-movers-jamalpur",
+      "/packers-movers-mokama"
+    ],
+    "xRobots": null
+  },
+  {
+    "route": "/packers-movers-patna",
+    "status": 200,
+    "title": "Packers and Movers in Patna | Om Rudra Packers and Movers",
+    "canonical": "https://omrudrapackersandmovers.com/packers-movers-patna",
+    "serviceLinkMinHeight": true,
+    "xRobots": null
+  },
+  {
+    "route": "/sitemap.xml",
+    "status": 200,
+    "title": "",
+    "xRobots": "noindex, follow"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "xRobots": "noindex, nofollow",
+    "body": {
+      "status": "ok",
+      "service": "om-rudra-packers-api",
+      "version": "1.0.0"
+    }
+  },
+  {
+    "route": "/health",
+    "status": 200,
+    "xRobots": "noindex, nofollow",
+    "body": {
+      "status": "ok",
+      "service": "om-rudra-packers-api"
+    }
+  },
+  {
+    "route": "/seo-audit-missing-route",
+    "status": 404,
+    "xRobots": "noindex, nofollow",
+    "body": {
+      "error": "Endpoint not found"
+    }
+  }
+]

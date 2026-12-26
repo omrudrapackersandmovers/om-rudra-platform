@@ -12,5 +12,7 @@ https://:branch.:project.pages.dev/*
 
 /sitemap.xsl
   Content-Type: application/xslt+xml; charset=utf-8
+/sitemap.xml
+  X-Robots-Tag: noindex, follow
 /sitemap-view.html
   X-Robots-Tag: noindex, follow

@@ -8,6 +8,8 @@ export interface Bindings extends Pick<WorkerBindings, "AI" | "CHAT_RATE_LIMITER
   NOTIFICATION_EMAIL?: string;
   TURNSTILE_SECRET_KEY?: string;
   JWT_SECRET?: string;
+  VAPID_PUBLIC_KEY?: string;
+  VAPID_PRIVATE_KEY?: string;
 }
 
 export type LeadStatus = "new" | "contacted" | "converted" | "lost";

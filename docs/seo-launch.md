@@ -4,7 +4,7 @@
 
 Run `npm run build` in `frontend/website`. The pipeline builds client assets, bundles the server renderer, renders the actual React pages to static HTML and validates the output. Deploy **only `frontend/website/dist`**. `dist-ssr` is a build tool, not a runtime server or deploy directory.
 
-There are 258 HTML documents: 61 indexable public pages, 195 noindex location enquiry pages, one noindex search page and one noindex error page. Page content, headings, canonical URLs, social metadata and JSON-LD are included before JavaScript executes. The browser hydrates normal pages; query-driven pages mount fresh to apply quote/search parameters.
+The build logs the current HTML document and sitemap URL counts. All listed location pages are indexable; search, quote confirmation and error pages are excluded. Page content, headings, canonical URLs, social metadata and JSON-LD are included before JavaScript executes. The browser hydrates normal pages; query-driven pages mount fresh to apply quote/search parameters.
 
 `src/data/site.js` defines the canonical paths used by generation, indexing rules and the sitemap. Location and route data remain in their existing modules. New data entries are picked up on the next build. Unknown URLs are not generated as successful pages.
 
@@ -64,7 +64,7 @@ Keep name, address and telephone consistent with the genuine Google Business Pro
 
 Each build generates these files from the same confirmed company, service, location and route data:
 
-- `/sitemap.xml` - all 61 canonical indexable HTML pages; search and error pages are excluded. No invented modification dates or priority scores are added.
+- `/sitemap.xml` - all canonical indexable HTML pages; search, quote confirmation and error pages are excluded. No invented modification dates or priority scores are added. Its HTTP `X-Robots-Tag: noindex, follow` keeps the XML document itself out of search results while leaving it accessible for sitemap processing.
 - `/robots.txt` - the standard crawler file. `User-agent: *` with `Allow: /` permits search and AI crawlers, including search, user-request and training bots. There are no agent-specific block rules or crawl delays.
 - `/robot.txt` - an identical convenience copy for the singular filename; crawlers normally read `/robots.txt`.
 - `/llms.txt` - an AI-readable business summary and links to every indexable page. It follows the emerging Markdown discovery convention and is supplementary to the actual HTML pages.

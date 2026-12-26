@@ -6,7 +6,9 @@ The consent component loads one async Google tag in the head after Accept analyt
 
 ## Required GA4 property setting
 
-In Google Analytics, Admin > Data streams > the website stream > Enhanced measurement, turn Enhanced measurement OFF. This implementation supplies page views itself. Automatic history page views would duplicate them; automatic site search or form measurement could capture information this implementation deliberately omits. Do not enable automatic form interactions or site search. No enquiry/conversion events are included in this installation.
+In Google Analytics, Admin > Data streams > the website stream > Enhanced measurement, turn Enhanced measurement OFF. This implementation supplies page views itself. Automatic history page views would duplicate them; automatic site search or form measurement could capture information this implementation deliberately omits. Do not enable automatic form interactions or site search.
+
+The implementation sends `generate_lead` only after the API confirms a successful moving quote or a contact enquiry with the Moving quote subject. `click_to_call` and `click_whatsapp` measure contact-link intent separately; neither proves a connected call, a sent message, or a booking. Mark `generate_lead` as a key event in the GA4 property and verify reception in Realtime. Direct confirmation-page visits do not count as leads. Consent refusal and blockers limit measured coverage; compare analytics with actual received enquiries.
 
 Save the stream setting, open the public site, accept analytics and use Test installation / Realtime to verify reception. Local checks verify tag commands, consent and routes; they cannot prove events have arrived in the Analytics account. Declined visitors and blocked scripts will not appear.
 

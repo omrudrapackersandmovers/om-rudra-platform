@@ -1,0 +1,162 @@
+[
+  {
+    "id": "f1e8c44b-3764-4c60-b23a-7e234ca4e358",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "a590929b-6128-4701-ab07-6d730e292eb2",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-13T13:47:53.44463Z"
+  },
+  {
+    "id": "b1a41e55-7753-4bf6-b4a2-96305332c585",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "ab37fa5c-7ad4-40cd-bbe6-594e95151999",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-14T16:55:06.04743Z"
+  },
+  {
+    "id": "4548c579-1f94-448e-835d-5c6826df9b5b",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "3d804772-7026-4567-a27c-babd6b9aa94e",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-20T15:15:31.536376Z"
+  },
+  {
+    "id": "0f97d847-bc27-49ab-90e4-57fe332a68f0",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "7ed83fc0-99b9-4bd3-b74a-f97240bd8195",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-29T10:04:55.672264Z"
+  },
+  {
+    "id": "2f0cbca8-04e1-4662-9daa-29170f8b77fb",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "417d20cd-69c9-4970-ae01-f1e0f707cb6a",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-29T10:17:20.378911Z"
+  },
+  {
+    "id": "f35e7b66-afe2-4a9e-9b4d-d349b2b3f7b4",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "28778ac4-7225-4c58-8c31-497d58d50cf5",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-29T10:31:26.338496Z"
+  },
+  {
+    "id": "650932ca-e249-4164-b66a-38c7916e557a",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "03588926-bc0f-4fd5-990c-7d531a85570c",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-29T10:40:09.134285Z"
+  },
+  {
+    "id": "0e7e9d83-9686-49df-b40d-5124732ad94a",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "9cb9c447-14a3-4562-a254-39452dde8348",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-10-29T10:50:26.866226Z"
+  },
+  {
+    "id": "cee3c96b-ad25-4fa5-9829-2a74b3a765cd",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "8321abd5-1f2f-4a43-a7db-54c146c4347e",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-01T14:47:53.64966Z"
+  },
+  {
+    "id": "b4845fc0-f62e-4594-af13-a331f78633f9",
+    "source": "wrangler",
+    "strategy": "percentage",
+    "author_email": "omrudrapackersandmovers@gmail.com",
+    "annotations": {
+      "workers/triggered_by": "deployment"
+    },
+    "versions": [
+      {
+        "version_id": "1b9ad1c9-a222-4c2e-b387-771eddc0095b",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-11-01T14:49:54.761708Z"
+  }
+]

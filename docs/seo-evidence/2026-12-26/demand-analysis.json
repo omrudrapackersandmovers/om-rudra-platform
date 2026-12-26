@@ -1,0 +1,5889 @@
+{
+  "generatedFrom": "C:\\Users\\devka\\dev-code-space\\UnyriseTech\\clients\\om-rudra-platform\\docs\\seo-evidence\\2026-12-26",
+  "lastDay": "2026-12-24",
+  "queryTotals": {
+    "rows": 539,
+    "clicks": 8,
+    "impressions": 2757,
+    "ctr": 0.29,
+    "position": 59.17
+  },
+  "chartTotals": {
+    "rows": 76,
+    "clicks": 62,
+    "impressions": 4663,
+    "ctr": 1.33,
+    "position": 45.78
+  },
+  "groups": [
+    {
+      "intent": "Brand",
+      "rows": 10,
+      "clicks": 1,
+      "impressions": 51,
+      "ctr": 1.96,
+      "position": 17.65
+    },
+    {
+      "intent": "Nearby",
+      "rows": 68,
+      "clicks": 2,
+      "impressions": 561,
+      "ctr": 0.36,
+      "position": 16.65
+    },
+    {
+      "intent": "Price",
+      "rows": 25,
+      "clicks": 0,
+      "impressions": 165,
+      "ctr": 0,
+      "position": 53.44
+    },
+    {
+      "intent": "City-to-city",
+      "rows": 16,
+      "clicks": 0,
+      "impressions": 81,
+      "ctr": 0,
+      "position": 79.22
+    },
+    {
+      "intent": "Vehicle",
+      "rows": 1,
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "intent": "Home",
+      "rows": 19,
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 82.55
+    },
+    {
+      "intent": "Office",
+      "rows": 9,
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 78.48
+    },
+    {
+      "intent": "Storage",
+      "rows": 4,
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 76.06
+    },
+    {
+      "intent": "General location/service",
+      "rows": 387,
+      "clicks": 5,
+      "impressions": 1817,
+      "ctr": 0.28,
+      "position": 72.19
+    }
+  ],
+  "opportunities": [
+    {
+      "query": "packers and movers near me",
+      "clicks": 2,
+      "impressions": 408,
+      "position": 13.35,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "interstate moving pricing",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 4.6,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    }
+  ],
+  "recent28Days": {
+    "rows": 28,
+    "clicks": 6,
+    "impressions": 2965,
+    "ctr": 0.2,
+    "position": 50.55
+  },
+  "preceding28Days": {
+    "rows": 28,
+    "clicks": 13,
+    "impressions": 1184,
+    "ctr": 1.1,
+    "position": 37.63
+  },
+  "queries": [
+    {
+      "query": "packers and movers near me",
+      "clicks": 2,
+      "impressions": 408,
+      "position": 13.35,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in bokaro",
+      "clicks": 0,
+      "impressions": 96,
+      "position": 50.09,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in durgapur",
+      "clicks": 1,
+      "impressions": 51,
+      "position": 65.9,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in begusarai",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 75.73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in katihar",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 71.83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in muzaffarpur",
+      "clicks": 0,
+      "impressions": 35,
+      "position": 72.2,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in bhopal",
+      "clicks": 0,
+      "impressions": 35,
+      "position": 125.54,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in gaya",
+      "clicks": 1,
+      "impressions": 30,
+      "position": 82.6,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "interstate moving pricing",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 4.6,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers and packers near me",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 20.5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "movers and packers in patna boring road",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 37.07,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers patna gola road",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 25.77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in indore",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 95.27,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in samastipur",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 74.64,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers charges in burdwan",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 44.58,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers in burdwan rates",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 57.67,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers asansol",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 63.29,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in durgapur",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 67.62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers from kolkata to patna",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 75.58,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers charges in durgapur",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 78.38,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers and packers in chennai",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 80.05,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in chandigarh",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 103.86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in hyderabad",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 74.05,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in bhagalpur",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 75.3,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in durgapur rates",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 76,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers movers in asansol",
+      "clicks": 0,
+      "impressions": 19,
+      "position": 61.42,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers bhopal",
+      "clicks": 0,
+      "impressions": 19,
+      "position": 116.05,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra packers and movers",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 15.61,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "packers and movers in burdwan",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 30.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers from kolkata to siliguri",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 90.17,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers in patna",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 100.72,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers jaipur",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 101.06,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in preet vihar",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 39.94,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in jaipur",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 106.76,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers bhagalpur",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 70.94,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in boring road",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 32.73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packers mumbai",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 49.27,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in asansol",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 68,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in howrah",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 80.8,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in gaya",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 99.07,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra transport",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 8.36,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "top packers and movers in burdwan",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 23.36,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers indore",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 89.07,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in mumbai",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 126.79,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "moving company in kolkata",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 53.62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers patna",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 113.15,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in burdwan",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 23.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in asansol",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 53.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in dumka",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 63.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in begusarai",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 71.58,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in darbhanga",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 77.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in hazaribagh",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 50.73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers mumbai",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 71.91,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in siliguri",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in omr",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 81.64,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in nagpur",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 85.36,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers lucknow",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 92.73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in burdwan",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 28.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office shifting in kanpur",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 67.5,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "warehouse shifting in nagpur",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 79.2,
+      "intent": "Storage",
+      "tags": [
+        "Storage"
+      ]
+    },
+    {
+      "query": "packers and movers in surat",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 96.9,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in lucknow",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 103.7,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in mirzapur",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 59.22,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in ahmedabad",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 59.78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in akurdi",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 62.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers muzaffarpur",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 80,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers indore",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 84.56,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers begusarai",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 85.44,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in greater noida",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 98.78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers near me",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 11,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "om packers and movers",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 11.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 12.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers patna near me",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 50.5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers ahmedabad near me",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 53.75,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in danapur",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 67.75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packers in asansol",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 68.88,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers durgapur",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 69.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers chandigarh",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 89.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers bhopal",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 104,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra transport nagpur",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 13.86,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "packers and movers burdwan",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 24.71,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in gopalganj",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 55.86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "patna transport kolkata",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 59.14,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers danapur",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 64.71,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers asansol",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 66.43,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in solan",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 75.57,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in kanpur",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 76.71,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers greater noida",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 89.86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in mugalivakkam",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 97.57,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in chennai",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 125.71,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers samastipur",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers lucknow near me",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 57.67,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers charges in barasat",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 61,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers dhanbad",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 70.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers bhagalpur",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 76.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in gaya",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 76.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in muzaffarpur",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 80.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers from lucknow to kanpur",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 82.83,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers charges in janakpuri",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 93.83,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "near me movers and packers",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 9.2,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in bailey road",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 36.6,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in mathura",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 48.6,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in khagaria",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 51.6,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers mumbai near me",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 53.2,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "movers and packers in mumbai",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 68.6,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers katihar",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 71,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers howrah",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 74,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting in kanpur",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 75.6,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "packers and movers patna to delhi",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 76.2,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers from bhubaneswar to patna",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 76.6,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers in sasaram",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "sofa shifting in lucknow",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in gaya bihar",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 79,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in janakpuri",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers hyderabad",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 85.8,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in indore",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers jamshedpur",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 88.2,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers ranchi",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in egmore",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 90.4,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packers patna",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 92.2,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in uttarahalli",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 95.2,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in patna",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 96,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in varanasi",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 107.4,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers cost calculator",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 2.5,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 11,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "near me packers and movers",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 12.75,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers material",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 14.75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 20.75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers bokaro",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 42,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers indore near me",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 50.5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers muzaffarpur bihar",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 65.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in buxar",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 66,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in dibrugarh",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 69.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in dhanbad",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 76.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "top packers and movers in okhla",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 77.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in gaya bihar",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 79,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers from lucknow to agra",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 81.5,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "bed shifting in lucknow",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 82.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers gaya",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 82.25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers kanpur",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 82.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers & movers in ranchi",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 85,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "house shifting in chandigarh",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 85.25,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "packers and movers surat",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 86.75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office shifting in lucknow",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 89,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "movers and packers jaipur",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 89.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in sowcarpet",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 92.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers charges indore",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 94,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers from kolkata to ranchi",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 94.75,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers in mandaveli",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 94.75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "house shifting in ahmedabad",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 95.75,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "movers and packers patna",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 102,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "double layer",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 1,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers carton boxes",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 1.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packer and movers near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "shifting boxes near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers movers near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 14.33,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "om packers and movers near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 14.67,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "rudra packers and movers bhubaneswar",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 32,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "packers and movers in bihta",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 36,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers mirzapur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 54,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in pune",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 54.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers mumbai near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 54.33,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in madhubani",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 55.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers ahmedabad",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 56,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office shifting charges in bhopal",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 57.67,
+      "intent": "Price",
+      "tags": [
+        "Price",
+        "Office"
+      ]
+    },
+    {
+      "query": "movers and packers in noida",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 60.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in lakhisarai",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 64.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "top packers and movers in vasant kunj",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 64.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in paschim vihar",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 67.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "asansol packers and movers",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 67.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra packers & movers pvt. ltd.",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 67.67,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "movers and packers nagpur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 68,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers dibrugarh",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 70,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "international movers in kanpur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 70.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "international movers in surat",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 71.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in indore near me",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 72,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "runway packers and movers",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 72,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in silchar",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 74,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers katihar",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 74.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office shifting charges in ranchi",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 76.67,
+      "intent": "Price",
+      "tags": [
+        "Price",
+        "Office"
+      ]
+    },
+    {
+      "query": "packers and movers in ghazipur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "top packers and movers in durgapur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 77.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers janakpuri",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in surat",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 80,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "top 10 packers and movers in patna",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 80,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in okhla",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 80.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in muzaffarpur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 80.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers citylight",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in vasant kunj",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in park street",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 82.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in pune",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 83.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers darbhanga",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 83.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best movers and packers in ahmedabad",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 87,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting in surat",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 87.67,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "office shifting in jaipur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 87.67,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "packers and movers chennai omr",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 87.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in oragadam",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 88.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packer and mover in ranchi",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting services in jaipur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 89.33,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "packers and movers nagpur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 89.67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting services in nagpur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 90.67,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "movers and packers in chandigarh",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 95,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in kankarbagh patna",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 95.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "local household shifting in surat",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 95.67,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "packers and movers harlur road",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 96,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in erandwane",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 96.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in karnataka",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 98.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers siliguri",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 100,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "patna packers and movers",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 105.33,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in patna",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 124,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in muzaffarpur bihar",
+      "clicks": 2,
+      "impressions": 2,
+      "position": 106.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "house shifting charges calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 2.5,
+      "intent": "Price",
+      "tags": [
+        "Price",
+        "Home"
+      ]
+    },
+    {
+      "query": "khagaria transport contact number",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 3,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "porter cost calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 4.5,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "mover and packer",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "furniture movers from one room to another",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city",
+        "Home"
+      ]
+    },
+    {
+      "query": "accessible removal near me",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9.5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "local packers and movers near me",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10.5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "naugachia transport contact number",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 19,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra packers and movers pvt ltd",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 24.5,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "packers and movers azamgarh",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 36.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "om ravi transport ahmedabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 37,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers coochbehar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 37,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "patna to delhi transport service",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 38.5,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers khagaria",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 49,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers bokaro",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 51.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers madhepura",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 52,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "india packers and movers dhanbad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 53,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers gopalganj",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 53.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "warehouse shifting in bhopal",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 54,
+      "intent": "Storage",
+      "tags": [
+        "Storage"
+      ]
+    },
+    {
+      "query": "packers and movers paschim vihar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 55.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers muzaffarnagar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 56.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in deoghar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 57,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers dumka",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 61,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "agarwal packers and movers muzaffarpur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in chapra",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 63.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in hyderabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 65,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers muzaffarpur bihar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 65,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers gorakhpur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 65.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in burnpur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 66.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in muzaffarnagar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 67.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "muzaffarpur packers and movers",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 68.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office movers",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 70,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "movers and packers asansol",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 71,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers indore near me",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 71,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in durg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 73.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best building lifting and shifting services in patna",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 74.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers patna kankarbagh",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 74.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "warehouse shifting in surat",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 76,
+      "intent": "Storage",
+      "tags": [
+        "Storage"
+      ]
+    },
+    {
+      "query": "best packers and movers in varanasi",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in patna kankarbagh",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "universal packers and movers bangalore",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "onroad packers and movers bangalore",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 78.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in jamshedpur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 78.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in bhopal",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 78.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in mansarovar jaipur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 79,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "dhanbad to kolkata packers",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 79.5,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "movers hyderabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 80,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in jamshedpur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "fridge shifting services in lucknow",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "kolkata to patna transport service",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82.5,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "movers packers in chandigarh",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers omr",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers varanasi",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "warehouse shifting in varanasi",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82.5,
+      "intent": "Storage",
+      "tags": [
+        "Storage"
+      ]
+    },
+    {
+      "query": "packers and movers in barasat",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in ahmedabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 83.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in ranchi",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 83.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers in patna",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "durga packers and movers bangalore",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 84.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers delhi to noida",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 84.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in ahemdabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 84.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "relocation services in jaipur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 84.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best movers and packers in surat",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 87,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "moving company near bengaluru old town",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 87,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in aminjikarai",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 87,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "ranchi packers movers",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 87,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in surat",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 88.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers uttarpara",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 88.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting services in surat",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 89,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "packers and movers durg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting in varanasi",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 89.5,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "movers and packers in jaipur",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 89.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "mumbai movers & packers",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 90,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packer and mover in patna",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 90,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers pune",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 90.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers mansarovar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 91,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office shifting in kolkata",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 91.5,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "local shifting charges in chandigarh",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 94,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "house shifting services in ahmedabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 94.5,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "packers and movers bangalore to bangalore",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 95,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers from lucknow to bangalore",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 95.5,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers uttarahalli",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 97,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers mumbra",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 98,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers chandigarh",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 98.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in patna",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 110,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "shifting services in patna",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 119,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in noida",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 140.5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "dtdc courier daltonganj",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra road carriers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "amuck handover near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "best packers and movers in barasat",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "omraj packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "ruddy handover near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "best packers and movers in howrah",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers for house shifting",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "pick up and move",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "table chairs",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "moov and packers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "movers and packers azamgarh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "pickup services near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "pumped porter near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "ruddy transfer near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "rudra movers and packers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "big uplift near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "muddy recipient near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "absorbing mailman near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "auspicious porter near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "impossible pickup near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "muddy anyone near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "obsequious pickup near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "obsequious uplift near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "pickup and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "ruddy upstairs near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "local movers and packers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "motionless carry near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "move my goods",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "odd carry near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in jaydev vihar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "pickup and movers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "postcode removals",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "utter migrant near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "wrong pickup near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "delivery packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "material shifting vehicle",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Vehicle",
+      "tags": [
+        "Vehicle"
+      ]
+    },
+    {
+      "query": "muddy conversion near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "muddy rider near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "pick up for shifting",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rudra transport service",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "storage and removals near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby",
+        "Storage"
+      ]
+    },
+    {
+      "query": "transportation of furniture",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "utter handover near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "\"relocation services\"",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "arrive packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "chunky reorganisation near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "dry mover near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "moving and packing services near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "oh movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "overt load near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers nearby me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packing and moving companies",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "pick up movers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "raspy transfer near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "single item movers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "home shifting services near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby",
+        "Home"
+      ]
+    },
+    {
+      "query": "move and packers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "om movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers meerut",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "household goods transport",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "move and packer near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "new patna transport ranchi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packing services near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers near by me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 18,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packer movers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 19,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "transport packers and movers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 19,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "near me packers movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers bardhaman",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packing",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "exact area",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "new patna transport kolkata",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 25,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "shifting services near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 25,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "office removals near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 27,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby",
+        "Office"
+      ]
+    },
+    {
+      "query": "packers and movers patna anisabad patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 27,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers near me contact number",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 28,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "om packers and movers lucknow",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 30,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in durgapur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 30,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "good movers and packers near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 31,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "om packers and movers noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 36,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "saguna more patna to boring road distance",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 36,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "ranchi to delhi transport",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 39,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "rudra packers and movers pvt. ltd. reviews",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 42,
+      "intent": "Brand",
+      "tags": [
+        "Brand"
+      ]
+    },
+    {
+      "query": "mundra to gurugram transportation charges",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 44,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "heavy machine packaging and moving service provider in kanpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 45,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in rajendra nagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 45,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers patna near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 47,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in kankarbagh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 48,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in barh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 50,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in bhagalpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 52,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in deoria",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 52,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "run cargo packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 52,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers muzaffarnagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 54,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "saguna more patna distance from my location",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 54,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "malba pickup in chandigarh price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 55,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers and packers in nagpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 55,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "om packers and movers patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 56,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers vasant kunj",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 56,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in laxmi nagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in hyderabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in madhubani bihar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in siwan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers siwan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rupana packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in muzaffarpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 59,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers jaipur near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 59,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers sasaram",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 59,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "overtop logistics",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 60,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in barasat rates",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 61,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "porter greater noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 61,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "biswas packers and movers muzaffarpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "durgapur packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in south delhi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers durgapur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 62,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers muzaffarpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 63,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in azamgarh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 64,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers in surat",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 64,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers lucknow near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 65,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers online calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 65,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "begusarai packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 66,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in mathura",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers gaya bihar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 67,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in bettiah",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 68,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in nawada",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 68,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "pick up service near me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 68,
+      "intent": "Nearby",
+      "tags": [
+        "Nearby"
+      ]
+    },
+    {
+      "query": "packers and movers in manimajra",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 69,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "om packers and movers hyderabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 70,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "heavy machine packaging and moving service provider in greater noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 72,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers durg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 72,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers ghazipur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 72,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers barasat",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers telangana",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "porter office in kanpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 73,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "porter service nagpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 73,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "mover and packer in chandigarh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 74,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in araria",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 74,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in varanasi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers hazaribagh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 75,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in bodh gaya",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 76,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in saharsa",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 76,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 77,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packer and mover in lucknow",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in bagdogra",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers purnia",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 78,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "corporate relocation in nagpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 79,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "packers and movers in noida sector 74",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 79,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers rajasthan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 79,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "indore moving company",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 80,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers varanasi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 80,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "kolkata to muzaffarpur transport service",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "om packers and movers bangalore",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers akurdi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers in jaipur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 81,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "indore packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 82,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers surat",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 82,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in darbhanga bihar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 82,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in purnia",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 82,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best movers and packers in nagpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "jaipur packers movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers patrakar colony jaipur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers ranchi jharkhand",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers jaipur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "top moving company bhopal",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 83,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in okhla",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "furniture shifting in lucknow",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 84,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "movers and packers pune",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packers nagpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "moving company indore",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and mover ahmedabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 84,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and mover in patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 85,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers from lucknow to noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 85,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers in sector 17 chandigarh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 85,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in jaipur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 85,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "patna movers packers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 85,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "with parking moving company mumbai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 85,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting services in ahmedabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "local packers and movers mumbai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packers chennai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "munger transport contact number",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers prahlad nagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "siliguri packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 86,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in howrah rates",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 87,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers undri pune",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 87,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in dhanbad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 88,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers mumbra",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 88,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers kanpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 88,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers in greater noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting services in bhopal",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "home shifting services in lucknow",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "indore movers and packers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers bhopal to indore",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers services in noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers charges in vasant kunj",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers nagpur rates",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "rove packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 89,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers in kolkata",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 90,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers packers hyderabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 90,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers from lucknow to delhi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 90,
+      "intent": "City-to-city",
+      "tags": [
+        "City-to-city"
+      ]
+    },
+    {
+      "query": "packers and movers in mumbra",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 90,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in dhanbad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 91,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packing and moving services in mumbai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 91,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rajiv nagar patna from my location",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 91,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers indore charges",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 92,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers in noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 92,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers undri",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 92,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "rajasthan packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 92,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "best packers and movers patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 93,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers indore price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 93,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "packers and movers in bhubaneswar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 93,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packing service",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 93,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in munirka",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 94,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "chandigarh packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 95,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "home shifting in ranchi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 95,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "home shifting in lucknow",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 96,
+      "intent": "Home",
+      "tags": [
+        "Home"
+      ]
+    },
+    {
+      "query": "office shifting services in noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 96,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "movers and packers ahmedabad charges",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers and packers ahmedabad rates",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "movers and packers in south mumbai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers in hyderabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "office shifting services in patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "intent": "Office",
+      "tags": [
+        "Office"
+      ]
+    },
+    {
+      "query": "packers and movers in mannady",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 98,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "relocation services bangalore",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 98,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "relocation services mumbai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 98,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "room shifting services in patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 98,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "luggage transport services in chennai",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 100,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers chennai mogappair",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 100,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in byculla",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 100,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in vasant kunj rates",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 100,
+      "intent": "Price",
+      "tags": [
+        "Price"
+      ]
+    },
+    {
+      "query": "best packers and movers in kanpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 108,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers greater noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 108,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers in lucknow",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 109,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers kanpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 110,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in meerut",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 116,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "lucknow packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 120,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "bhopal packers and movers",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 122,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers in patna bihar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 126,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers movers in indore",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 131,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "relocation services in noida",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 136,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "movers and packers ahmedabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 141,
+      "intent": "General location/service",
+      "tags": []
+    },
+    {
+      "query": "packers and movers hyderabad to bhubaneswar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 153,
+      "intent": "General location/service",
+      "tags": []
+    }
+  ],
+  "pages": [
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna",
+      "clicks": 12,
+      "impressions": 269,
+      "position": 45.8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-hyderabad",
+      "clicks": 1,
+      "impressions": 237,
+      "position": 23.91
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-siliguri",
+      "clicks": 0,
+      "impressions": 227,
+      "position": 34.81
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-durgapur",
+      "clicks": 2,
+      "impressions": 177,
+      "position": 60.88
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-chennai",
+      "clicks": 1,
+      "impressions": 169,
+      "position": 84.1
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bokaro",
+      "clicks": 0,
+      "impressions": 134,
+      "position": 46.69
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/",
+      "clicks": 24,
+      "impressions": 133,
+      "position": 12.77
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-muzaffarpur",
+      "clicks": 3,
+      "impressions": 130,
+      "position": 48.38
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-gaya",
+      "clicks": 1,
+      "impressions": 125,
+      "position": 57.51
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jaipur",
+      "clicks": 1,
+      "impressions": 125,
+      "position": 60.39
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-burdwan",
+      "clicks": 0,
+      "impressions": 122,
+      "position": 36.19
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-asansol",
+      "clicks": 0,
+      "impressions": 119,
+      "position": 61.03
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-indore",
+      "clicks": 0,
+      "impressions": 106,
+      "position": 76.25
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-lucknow",
+      "clicks": 0,
+      "impressions": 105,
+      "position": 66.54
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-ahmedabad",
+      "clicks": 0,
+      "impressions": 101,
+      "position": 50.97
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-begusarai",
+      "clicks": 2,
+      "impressions": 95,
+      "position": 74.54
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-mumbai",
+      "clicks": 2,
+      "impressions": 94,
+      "position": 70.57
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-bailey-road",
+      "clicks": 0,
+      "impressions": 93,
+      "position": 16.65
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bhagalpur",
+      "clicks": 0,
+      "impressions": 92,
+      "position": 51.34
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bhopal",
+      "clicks": 0,
+      "impressions": 92,
+      "position": 100.22
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-gola-road",
+      "clicks": 1,
+      "impressions": 85,
+      "position": 22.84
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-boring-road",
+      "clicks": 2,
+      "impressions": 80,
+      "position": 15.44
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-chandigarh",
+      "clicks": 0,
+      "impressions": 78,
+      "position": 72.47
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-nagpur",
+      "clicks": 0,
+      "impressions": 72,
+      "position": 51.42
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-surat",
+      "clicks": 0,
+      "impressions": 67,
+      "position": 65.54
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-patna-city",
+      "clicks": 3,
+      "impressions": 65,
+      "position": 27.37
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/pricing",
+      "clicks": 1,
+      "impressions": 64,
+      "position": 18.81
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bengaluru",
+      "clicks": 0,
+      "impressions": 62,
+      "position": 62.03
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-ranchi",
+      "clicks": 2,
+      "impressions": 59,
+      "position": 50.75
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-katihar",
+      "clicks": 1,
+      "impressions": 54,
+      "position": 66.19
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-kolkata",
+      "clicks": 0,
+      "impressions": 54,
+      "position": 52.96
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-kanpur",
+      "clicks": 0,
+      "impressions": 52,
+      "position": 70.06
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/contact",
+      "clicks": 1,
+      "impressions": 51,
+      "position": 12.41
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-greater-noida",
+      "clicks": 0,
+      "impressions": 50,
+      "position": 62.02
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-samastipur",
+      "clicks": 1,
+      "impressions": 47,
+      "position": 77.94
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-saguna-more",
+      "clicks": 0,
+      "impressions": 47,
+      "position": 12.28
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jamshedpur",
+      "clicks": 0,
+      "impressions": 46,
+      "position": 29.15
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-danapur",
+      "clicks": 0,
+      "impressions": 43,
+      "position": 29.91
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-varanasi",
+      "clicks": 0,
+      "impressions": 43,
+      "position": 47.95
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-pune",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 71.51
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-dhanbad",
+      "clicks": 0,
+      "impressions": 39,
+      "position": 51.33
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-kolkata",
+      "clicks": 0,
+      "impressions": 39,
+      "position": 54.18
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-kaimur",
+      "clicks": 0,
+      "impressions": 37,
+      "position": 21.59
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-rosera",
+      "clicks": 2,
+      "impressions": 34,
+      "position": 20
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-darbhanga",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 70.53
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/about",
+      "clicks": 2,
+      "impressions": 33,
+      "position": 24.18
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packing-materials",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 8.82
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/where-we-serve",
+      "clicks": 2,
+      "impressions": 32,
+      "position": 24.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-dumka",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 49.52
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-rohtas",
+      "clicks": 2,
+      "impressions": 28,
+      "position": 50.46
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-howrah",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 75.17
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/muzaffarpur-to-kolkata",
+      "clicks": 1,
+      "impressions": 23,
+      "position": 10.57
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-hanuman-nagar",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 18.65
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 68.91
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-rajiv-nagar",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 19.19
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-hazaribagh",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 35.81
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-lakhisarai",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 51
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-noida",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 82.6
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-gopalganj",
+      "clicks": 0,
+      "impressions": 19,
+      "position": 43.47
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/bhagalpur-to-delhi",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 6.28
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-preet-vihar",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 38.61
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/ranchi-to-delhi",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 20
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/services/office-commercial-shifting",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 69.12
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-janakpuri",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 87.65
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/bhagalpur-to-kolkata",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 5.81
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-khagaria",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 27.88
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-pune",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-ranchi",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 8.47
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-dhaka",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 8.8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-boring-canal-road",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 15.67
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-deoghar",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 23.87
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-mumbai",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 26.27
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-madhepura",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 33.13
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-bhubaneswar",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 39
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-raja-bazar",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 10.14
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-fraser-road",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 24
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jaynagar",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 40.36
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-ashiana-digha-road",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 7.92
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/services/packing-unpacking",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 39.54
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-ghazipur",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 58.23
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-mirzapur",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 58.31
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-palamu",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 14.92
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-khagaul",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 22
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-delhi",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 41.83
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-north-24-parganas",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 67.17
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/terms",
+      "clicks": 3,
+      "impressions": 11,
+      "position": 54.64
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/privacy",
+      "clicks": 2,
+      "impressions": 11,
+      "position": 70.45
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/get-quote",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 52.55
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/services/home-shifting",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 65.91
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/muzaffarpur-to-delhi",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 7.18
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-hilsa",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 9.18
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bakhtiyarpur",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 13
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-ashiana-nagar",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 19.09
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-exhibition-road",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 31.45
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/services/loading-unloading",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 69.73
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/gaya-to-kolkata",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 8.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-azamgarh",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 46.6
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jhanjharpur",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 51.7
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/services/warehousing-storage",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 75.4
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-mathura",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 37.67
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-madhubani",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 54.33
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-vasant-kunj",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 75.67
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-paliganj",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 11.75
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-buxar",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 60.71
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-muzaffarnagar",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 61.29
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-dibrugarh",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 69.57
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/gaya-to-delhi",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 7.83
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-jamshedpur",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 9.17
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-silchar",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 41.83
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bhubaneswar",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 44.83
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-purnia",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 85.33
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-dalsinghsarai",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 14.8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jhajha",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 34.8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-east-champaran",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 37.8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-west-champaran",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 47.8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-paschim-vihar",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 62.6
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-dumraon",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 6
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-khajekalan",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-chowk",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 8.25
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-fatuha",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 15.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-giridih",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 20.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jamui",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 31.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-siwan",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 32.25
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-barh",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 33.75
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-kankarbagh",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 46.25
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jhansi",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 63.75
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-jehanabad",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 69
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/services/car-transportation",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 70.25
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-saharsa",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 75.75
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-siliguri",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-firozabad",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 5.33
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-rukunpura",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.67
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-chandigarh",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9.33
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-chakulia",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 22.67
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bihta",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 36
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-nalanda",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 74
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-nawada",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 80.33
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-meerut",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 90
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-gorakhpur",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 114.67
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/jamshedpur-to-mumbai",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 4.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-bhopal",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-varanasi",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-kidwaipuri",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-basti",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-simdega",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/ranchi-to-hyderabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-ram-krishna-nagar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-bikram",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-gurgaon",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-arrah",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 20
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-kushinagar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 24.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-chatra",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 26.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-deoria",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 31.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-cooch-behar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 37
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-banka",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 71
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-araria",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 73
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-munger",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 101.5
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-dwarka",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 113
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-murshidabad",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 130
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-south-24-parganas",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 131
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-ballia",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-hyderabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-rafiganj",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-malda",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-patliputra-colony",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-dhanbad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-allahabad",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/ranchi-to-patna",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-indore",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-garhwa",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-seraikela",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-daudnagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/route/patna-to-jaipur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-rajendra-nagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 15
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-ayodhya",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 31
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-islampur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 32
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-lalganj",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 36
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-raxaul",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 36
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-patna-gardanibagh",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 52
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-laxmi-nagar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-supaul",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-delhi-south-extension",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 62
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-sitamarhi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 74
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-koderma",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 98
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-ghaziabad-ncr",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 128
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-maner",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 136
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-sheohar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 147
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-lohardaga",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 150
+    },
+    {
+      "page": "https://omrudrapackersandmovers.com/packers-movers-saharanpur",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 151
+    }
+  ]
+}

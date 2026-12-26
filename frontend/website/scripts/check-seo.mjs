@@ -29,6 +29,11 @@ for (const [slug, guide] of Object.entries(editorialGuides)) {
   assert.equal($('input[name="from"]').attr("value"), locationAddress(location), `${slug}: enquiry pickup lost`);
 }
 const locationDescriptions = new Set();
+// Regional suggestions must also discover locations beyond the first directory entries.
+for (const location of allLocationPages.filter(item => item.type !== "locality")) {
+  const peers = allLocationPages.filter(item => item.state === location.state && item.type !== "locality" && item.slug !== location.slug);
+  if (peers.length) assert(peers.some(peer => getLocationPageData(peer.slug).sameState.slice(0, 8).some(item => item.slug === location.slug)), `${location.slug}: missing contextual regional inbound link`);
+}
 for (const location of allLocationPages) {
   assert(indexablePaths.includes(locationPath(location)), `${location.slug}: service location missing from search`);
   const data = getLocationPageData(location.slug);
@@ -110,6 +115,12 @@ for (const p of staticPaths) {
 }
 for (const p of indexablePaths) if (p !== "/" && !inbound.has(p)) errors.push(`Orphan page: ${p}`);
 const sitemap = load(await readFile(path.join(dist, "sitemap.xml"), "utf8"), { xmlMode: true });
+const pricing = load(await readFile(fileFor("/pricing"), "utf8"));
+for (const id of ["pricing-local", "pricing-interstate", "pricing-vehicle"]) {
+  assert(pricing(`#${id}`).text().length > 150, `${id}: pricing content must be in initial HTML`);
+  assert(pricing(`a[href="#${id}"]`).length, `${id}: pricing jump link missing`);
+}
+assert(pricing("h1").text().includes("Packers and movers charges"), "Pricing heading must describe moving charges");
 const urls = sitemap("loc").toArray().map(element => sitemap(element).text());
 assert.deepEqual(new Set(urls), new Set(indexablePaths.map(p => `${siteUrl}${p}`)));
 assert.equal(urls.length, indexablePaths.length);

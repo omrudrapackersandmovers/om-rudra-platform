@@ -5,13 +5,18 @@ import { adminRouter } from "./routes/admin.routes";
 import { chatRouter } from "./routes/chat.routes";
 import { Bindings } from "./types";
 import { drainEmailOutbox, maintainEmailOutbox } from "./services/email-outbox.service";
+import { drainPushOutbox, maintainPushOutbox } from "./services/push.service";
 
 const app = new Hono<{ Bindings: Bindings }>();
 
 app.use("*", async (c, next) => {
+  // The domain Search Console property also includes this API subdomain.
+  // Keep JSON/status endpoints out of search without blocking crawler access.
+  c.header("X-Robots-Tag", "noindex, nofollow");
   await next();
   if (["POST", "PUT", "PATCH"].includes(c.req.method) && c.res.status < 400 && !c.req.path.includes("/auth/") && c.req.path !== "/api/chat") {
     c.executionCtx.waitUntil(drainEmailOutbox(c.env).catch(() => console.error("email_outbox_drain_failed")));
+    c.executionCtx.waitUntil(drainPushOutbox(c.env).catch(() => console.error("push_dispatch_failed")));
   }
 });
 
@@ -89,5 +94,6 @@ export default {
   fetch: app.fetch,
   async scheduled(_controller: ScheduledController, env: Bindings, ctx: ExecutionContext) {
     ctx.waitUntil(maintainEmailOutbox(env));
+    ctx.waitUntil(maintainPushOutbox(env));
   },
 };

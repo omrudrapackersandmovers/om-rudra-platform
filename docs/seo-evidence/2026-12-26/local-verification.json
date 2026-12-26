@@ -1,0 +1,21 @@
+{
+  "indexablePages": 257,
+  "belowThreeInboundLinks": 1,
+  "begusaraiInbound": 9,
+  "arwalInbound": 9,
+  "pricingSections": [
+    {
+      "id": "pricing-local",
+      "inInitialHtml": true
+    },
+    {
+      "id": "pricing-interstate",
+      "inInitialHtml": true
+    },
+    {
+      "id": "pricing-vehicle",
+      "inInitialHtml": true
+    }
+  ],
+  "bikeSelectionBrowserCheck": "aria-pressed=true; no console errors"
+}

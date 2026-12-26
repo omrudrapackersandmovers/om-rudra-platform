@@ -68,6 +68,7 @@ import {
 } from "../controllers/admin.controller";
 import { authMiddleware } from "../middlewares/auth";
 import { Bindings } from "../types";
+import { pushRouter } from "./push.routes";
 
 export const adminRouter = new Hono<{ Bindings: Bindings }>();
 
@@ -81,6 +82,8 @@ adminRouter.get("/settings", handleGetSettings);
 
 // Protected routes (require Bearer JWT)
 adminRouter.use("*", authMiddleware);
+adminRouter.use("*", async (c, next) => { c.header("Cache-Control", "no-store"); await next(); });
+adminRouter.route("/push", pushRouter);
 
 adminRouter.get("/emails", async c => {
   const result = await c.env.DB.prepare(`SELECT id,kind,entity_id,recipient,status,attempts,last_error,provider_id,created_at,accepted_at,(status='failed' AND uncertain_since IS NULL) AS can_retry

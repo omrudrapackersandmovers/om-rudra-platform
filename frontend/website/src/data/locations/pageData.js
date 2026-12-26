@@ -23,7 +23,13 @@ export function getLocationPageData(slug) {
     if (!listedAreas.some(item => item.name.toLowerCase() === name.toLowerCase())) listedAreas.push({ name });
   }
   const routes = allRoutes.filter(route => route.fromSlug === citySlug || route.toSlug === citySlug);
-  const sameState = allLocationPages.filter(item => item.state === location.state && item.slug !== slug && item.type !== "locality");
+  // Rotate regional suggestions rather than linking only the first eight cities
+  // from every page. This keeps later directory entries discoverable in context.
+  const regionalLocations = allLocationPages.filter(item => item.state === location.state && item.type !== "locality");
+  const regionalIndex = regionalLocations.findIndex(item => item.slug === citySlug);
+  const sameState = regionalIndex >= 0
+    ? [...regionalLocations.slice(regionalIndex + 1), ...regionalLocations.slice(0, regionalIndex)]
+    : regionalLocations.filter(item => item.slug !== slug);
   const label = location.type === "locality" ? location.name.split(",")[0] : location.name;
   const searchName = location.type === "locality" ? `${label}, ${location.city}` : location.name;
   const seo = {

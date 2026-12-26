@@ -20,6 +20,7 @@ import CustomSelect from "../../../shared/components/CustomSelect";
 import Button from "../../../shared/components/Button";
 import { company } from "@/data/company";
 import { trackEnquiry, trackPage } from "@/utils/analytics.js";
+import { useTurnstile } from "@/utils/useTurnstile.js";
 import LocationAutocomplete from "./LocationAutocomplete";
 import { detectUserCity, detectFromBrowserGps } from "@/apps/main-website/utils/geoService";
 
@@ -76,6 +77,7 @@ const SERVICE_SLUG_MAP = {
   "bike-transport": "Bike transport",
   "bike": "Bike transport",
   "bike-two-wheeler-transportation": "Bike transport",
+  "bike-transportation": "Bike transport",
   "bike-standard": "Bike transport",
   "bike-premium": "Bike transport",
   "two-wheeler": "Bike transport",
@@ -229,6 +231,7 @@ const QuoteForm = ({
   const [errors, setErrors] = useState({});
   const [serverError, setServerError] = useState("");
   const [step, setStep] = useState(1);
+  const { siteKey, containerRef: securityRef, token: securityToken, error: securityError, reset: resetSecurity } = useTurnstile(step === 2 && status !== "success");
   const stepHeadingRef = useRef(null);
   const changeStep = next => {
     setStep(next);
@@ -447,6 +450,10 @@ const QuoteForm = ({
       return;
     }
 
+    if (siteKey && !securityToken) {
+      setServerError("Please complete the security check before sending your request.");
+      return;
+    }
     setStatus("submitting");
 
     try {
@@ -459,7 +466,7 @@ const QuoteForm = ({
       const res = await fetch(`${apiBase}/api/leads`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, turnstileToken: securityToken }),
         signal: AbortSignal.timeout(15000),
       });
 
@@ -491,6 +498,8 @@ const QuoteForm = ({
       console.error("Quote submission error:", err);
       setStatus("idle");
       setServerError("Unable to send your request. Please check your connection or use the call or WhatsApp options.");
+    } finally {
+      resetSecurity();
     }
   };
 
@@ -613,10 +622,11 @@ const QuoteForm = ({
                   <button
                     key={chip.val}
                     type="button"
+                    aria-pressed={isSelected}
                     onClick={() => {
                       setForm((prev) => ({ ...prev, service: chip.val }));
                     }}
-                    className={`px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-200 cursor-pointer select-none active:scale-[0.98] ${
+                    className={`min-h-11 px-3 sm:px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap shrink-0 transition-colors duration-200 cursor-pointer select-none active:scale-[0.98] ${
                       isSelected
                         ? "bg-primary text-white border border-primary shadow-xs"
                         : "bg-surface border border-border text-text hover:border-primary/40 hover:bg-background"
@@ -880,6 +890,7 @@ const QuoteForm = ({
             </fieldset>
             {/* Submit & Assurance */}
             <div className="sm:col-span-2 pt-2">
+              {step === 2 && siteKey && <div className="mb-4"><div ref={securityRef} />{securityError && <p role="alert" className="text-sm text-danger mt-2">{securityError}</p>}</div>}
               {status === "error" && (
                 <div className="p-4 mb-4 rounded-[var(--radius-md)] bg-danger/10 border border-danger/20 text-sm text-danger font-medium" role="alert">
                   Something went wrong while submitting. Please call or WhatsApp us directly.
