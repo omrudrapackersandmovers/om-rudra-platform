@@ -25,6 +25,7 @@ import {
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
 import { CardGridSkeleton } from "../../shared/components/Skeleton";
 import { exportToCsv } from "../../shared/utils/csvExport";
+import NumberFlow from "../../shared/components/NumberFlow";
 import { getErrorMessage, toast } from "../../shared/utils/toast";
 import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
@@ -191,7 +192,7 @@ const QuotesList = () => {
               <FileSpreadsheet className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mt-1 sm:mt-2 font-mono">{totalQuotes}</p>
+          <p className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mt-1 sm:mt-2 font-mono"><NumberFlow value={totalQuotes} /></p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">All estimates created</p>
         </div>
 
@@ -202,7 +203,7 @@ const QuotesList = () => {
               <CheckCircle2 className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-300 mt-1 sm:mt-2 font-mono">{acceptedCount}</p>
+          <p className="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-300 mt-1 sm:mt-2 font-mono"><NumberFlow value={acceptedCount} /></p>
           <p className="text-[10px] sm:text-[11px] text-emerald-600 dark:text-emerald-300 font-medium mt-0.5 truncate">
             {totalQuotes > 0 ? `${Math.round((acceptedCount / totalQuotes) * 100)}% Win Rate` : "0%"}
           </p>
@@ -215,7 +216,7 @@ const QuotesList = () => {
               <Clock className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-brand-600 dark:text-brand-300 mt-1 sm:mt-2 font-mono">{sentCount}</p>
+          <p className="text-xl sm:text-2xl font-black text-brand-600 dark:text-brand-300 mt-1 sm:mt-2 font-mono"><NumberFlow value={sentCount} /></p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">Awaiting approval</p>
         </div>
 
@@ -227,10 +228,10 @@ const QuotesList = () => {
             </span>
           </div>
           <p className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mt-1 sm:mt-2 font-mono truncate">
-            ₹{totalAcceptedValue.toLocaleString("en-IN")}
+            <NumberFlow value={totalAcceptedValue} prefix="₹" />
           </p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">
-            Pipeline: ₹{totalPipelineValue.toLocaleString("en-IN")}
+            Pipeline: <NumberFlow value={totalPipelineValue} prefix="₹" />
           </p>
         </div>
       </div>
@@ -315,8 +316,16 @@ const QuotesList = () => {
           {filteredQuotes.map((quote) => (
             <div
               key={quote.id}
+              role="button"
+              tabIndex={0}
               onClick={() => navigate(`/quotes/${quote.id}`)}
-              className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 p-4 sm:p-5 shadow-2xs hover:shadow-md hover:border-brand-400 cursor-pointer transition-all flex flex-col justify-between space-y-3 group"
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                  e.preventDefault();
+                  navigate(`/quotes/${quote.id}`);
+                }
+              }}
+              className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 p-4 sm:p-5 shadow-2xs hover:shadow-md hover:border-brand-400 cursor-pointer transition-all flex flex-col justify-between space-y-3 group focus-visible:outline-2 focus-visible:outline-brand-600"
             >
               <div className="space-y-2.5">
                 {/* Row 1: Quote # and Status Badge */}
@@ -340,11 +349,11 @@ const QuotesList = () => {
 
                 {/* Row 3: Route Box */}
                 <div className="bg-slate-50/80 dark:bg-slate-950/80 border border-slate-100 dark:border-slate-800 rounded-xl p-2.5 flex items-center justify-between text-xs text-slate-700 dark:text-slate-200">
-                  <div className="flex items-center gap-1.5 font-medium truncate">
+                  <div className="flex items-center gap-1.5 font-medium min-w-0">
                     <MapPin className="w-3.5 h-3.5 text-brand-600 dark:text-brand-300 shrink-0" />
-                    <span className="truncate">{quote.movingFrom}</span>
+                    <span className="truncate" title={quote.movingFrom}>{quote.movingFrom}</span>
                     <ArrowRight className="w-3 h-3 text-slate-400 shrink-0" />
-                    <span className="font-semibold text-brand-950 dark:text-brand-300 truncate">{quote.movingTo}</span>
+                    <span className="font-semibold text-brand-950 dark:text-brand-300 truncate" title={quote.movingTo}>{quote.movingTo}</span>
                   </div>
                 </div>
               </div>
@@ -357,7 +366,18 @@ const QuotesList = () => {
                     ₹{Number(quote.totalAmount || 0).toLocaleString("en-IN")}
                   </span>
                 </div>
-                <div className="flex items-center gap-1.5 sm:gap-2">
+                <div className="flex items-center gap-1.5">
+                  {quote.customerPhone && (
+                    <a
+                      href={`tel:${quote.customerPhone}`}
+                      onClick={(e) => e.stopPropagation()}
+                      className="w-8 h-8 inline-flex items-center justify-center bg-slate-50 dark:bg-slate-800 hover:bg-emerald-50 dark:hover:bg-emerald-950 text-slate-600 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-300 border border-slate-200/80 dark:border-slate-700 rounded-lg transition-colors"
+                      title={`Call ${quote.customerName}`}
+                      aria-label={`Call ${quote.customerName}`}
+                    >
+                      <Phone className="w-3.5 h-3.5" />
+                    </a>
+                  )}
                   {quote.customerPhone && (
                     <a
                       href={`https://wa.me/${normalizeWhatsAppDigits(quote.customerPhone)}?text=${encodeURIComponent(
@@ -366,10 +386,10 @@ const QuotesList = () => {
                       target="_blank"
                       rel="noreferrer"
                       onClick={(e) => e.stopPropagation()}
-                      className="inline-flex items-center gap-1 px-2 py-1 bg-emerald-50 dark:bg-emerald-950 hover:bg-emerald-100 dark:hover:bg-emerald-950 text-emerald-800 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/80 rounded-lg text-[11px] font-semibold transition-colors"
+                      className="h-8 inline-flex items-center gap-1 px-2.5 bg-emerald-50 dark:bg-emerald-950 hover:bg-emerald-100 dark:hover:bg-emerald-900 text-emerald-800 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/80 rounded-lg text-[11px] font-semibold transition-colors"
                       title="Share Quote on WhatsApp"
                     >
-                      <MessageSquare className="w-3 h-3 text-emerald-600 dark:text-emerald-300" />
+                      <MessageSquare className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-300" />
                       <span>WhatsApp</span>
                     </a>
                   )}
@@ -379,12 +399,16 @@ const QuotesList = () => {
                       e.stopPropagation();
                       navigate(`/quotes/${quote.id}/edit`);
                     }}
-                    className="p-1.5 hover:text-brand-600 dark:hover:text-brand-300 hover:bg-brand-50 dark:hover:bg-brand-950 rounded-lg text-slate-400 transition-colors"
+                    className="w-8 h-8 inline-flex items-center justify-center border border-slate-200/80 dark:border-slate-700 hover:border-brand-300 dark:hover:border-brand-700 hover:text-brand-600 dark:hover:text-brand-300 hover:bg-brand-50 dark:hover:bg-brand-950 rounded-lg text-slate-500 dark:text-slate-400 transition-colors cursor-pointer"
                     title="Edit Quote"
+                    aria-label={`Edit quote ${quote.quoteNumber}`}
                   >
                     <Edit2 className="w-3.5 h-3.5" />
                   </button>
-                  <span className="text-brand-600 dark:text-brand-300 font-semibold group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-1 text-xs">
+                  <span
+                    aria-hidden="true"
+                    className="w-8 h-8 inline-flex items-center justify-center rounded-lg bg-brand-50 dark:bg-brand-950 text-brand-600 dark:text-brand-300 group-hover:bg-brand-600 group-hover:text-white transition-colors"
+                  >
                     <ArrowRight className="w-3.5 h-3.5" />
                   </span>
                 </div>

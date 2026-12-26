@@ -22,6 +22,7 @@ import { useGetLeadsQuery } from "../../../../store/apiSlices/leadsApiSlice";
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
 import { exportToCsv } from "../../shared/utils/csvExport";
 import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
+import NumberFlow from "../../shared/components/NumberFlow";
 
 export default function CustomersList({ customers, search, setSearch, refetch, isFetching }) {
   const navigate = useNavigate();
@@ -115,7 +116,7 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
             </span>
           </div>
           <p className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mt-1 sm:mt-2 font-mono">
-            {customers.length}
+            <NumberFlow value={customers.length} />
           </p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">Customer profiles</p>
         </div>
@@ -130,7 +131,7 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
             </span>
           </div>
           <p className="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-300 mt-1 sm:mt-2 font-mono">
-            {repeatCount}
+            <NumberFlow value={repeatCount} />
           </p>
           <p className="text-[10px] sm:text-[11px] text-emerald-600 dark:text-emerald-300 font-medium mt-0.5 truncate">
             {customers.length > 0 ? `${Math.round((repeatCount / customers.length) * 100)}% repeat rate` : "Multiple inquiries"}
@@ -147,7 +148,7 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
             </span>
           </div>
           <p className="text-xl sm:text-2xl font-black text-brand-600 dark:text-brand-300 mt-1 sm:mt-2 font-mono">
-            {allLeads.length}
+            <NumberFlow value={allLeads.length} />
           </p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">Linked moving leads</p>
         </div>
@@ -162,7 +163,7 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
             </span>
           </div>
           <p className="text-xl sm:text-2xl font-black text-amber-600 dark:text-amber-300 mt-1 sm:mt-2 font-mono">
-            {convertedMovesCount}
+            <NumberFlow value={convertedMovesCount} />
           </p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">Booked relocations</p>
         </div>
@@ -359,12 +360,12 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
 
                         {/* Move Size from form */}
                         {latestLead.notes && (
-                          <div className="pt-2 border-t border-slate-200/50 dark:border-slate-800/60 text-xs">
-                            <span className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                          <div className="pt-2 border-t border-slate-200/50 dark:border-slate-800/60 text-xs flex items-baseline gap-1.5">
+                            <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 shrink-0">
                               Move size:
                             </span>
-                            <p className="mt-0.5 line-clamp-2 leading-relaxed text-slate-800 dark:text-slate-200 font-medium">
-                              {latestLead.notes}
+                            <p className="line-clamp-2 leading-relaxed text-slate-800 dark:text-slate-200 font-medium min-w-0">
+                              {latestLead.notes.replace(/^move\s*size\s*:\s*/i, "")}
                             </p>
                           </div>
                         )}
@@ -425,10 +426,16 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
 
                     <button
                       type="button"
-                      onClick={() => navigate(`/customers/${customer.id}`)}
-                      className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-brand-600 dark:hover:text-brand-300 font-semibold cursor-pointer transition-colors"
+                      onClick={() =>
+                        navigate(
+                          `/quotes/new?name=${encodeURIComponent(customer.name || "")}&phone=${encodeURIComponent(
+                            customer.phone || ""
+                          )}&email=${encodeURIComponent(customer.email || "")}`
+                        )
+                      }
+                      className="inline-flex items-center gap-1 text-brand-600 dark:text-brand-300 hover:underline font-semibold cursor-pointer transition-colors"
                     >
-                      <span>History</span>
+                      <span>New Quote</span>
                       <ArrowRight className="w-3 h-3" />
                     </button>
                   </div>

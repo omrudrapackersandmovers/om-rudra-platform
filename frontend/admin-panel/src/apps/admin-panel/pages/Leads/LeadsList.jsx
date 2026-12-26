@@ -37,6 +37,7 @@ import { FormField } from "../../../../components/FormField";
 import { CardGridSkeleton } from "../../shared/components/Skeleton";
 import { exportToCsv } from "../../shared/utils/csvExport";
 import { Select } from "../../shared/components/Select";
+import NumberFlow from "../../shared/components/NumberFlow";
 import { getErrorMessage, toast } from "../../shared/utils/toast";
 import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
@@ -300,7 +301,7 @@ const LeadsList = () => {
               <User className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mt-1 sm:mt-2 font-mono">{totalLeads}</p>
+          <p className="text-xl sm:text-2xl font-black text-slate-900 dark:text-slate-100 mt-1 sm:mt-2 font-mono"><NumberFlow value={totalLeads} /></p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">All channel inquiries</p>
         </div>
 
@@ -311,7 +312,7 @@ const LeadsList = () => {
               <AlertCircle className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-rose-600 dark:text-rose-300 mt-1 sm:mt-2 font-mono">{newLeadsCount}</p>
+          <p className="text-xl sm:text-2xl font-black text-rose-600 dark:text-rose-300 mt-1 sm:mt-2 font-mono"><NumberFlow value={newLeadsCount} /></p>
           <p className="text-[10px] sm:text-[11px] text-rose-500 font-medium mt-0.5 truncate">Needs follow-up</p>
         </div>
 
@@ -322,7 +323,7 @@ const LeadsList = () => {
               <Clock className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-amber-600 dark:text-amber-300 mt-1 sm:mt-2 font-mono">{contactedCount}</p>
+          <p className="text-xl sm:text-2xl font-black text-amber-600 dark:text-amber-300 mt-1 sm:mt-2 font-mono"><NumberFlow value={contactedCount} /></p>
           <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5 truncate">Quote discussed</p>
         </div>
 
@@ -333,7 +334,7 @@ const LeadsList = () => {
               <TrendingUp className="w-4 h-4" />
             </span>
           </div>
-          <p className="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-300 mt-1 sm:mt-2 font-mono">{convertedCount}</p>
+          <p className="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-300 mt-1 sm:mt-2 font-mono"><NumberFlow value={convertedCount} /></p>
           <p className="text-[10px] sm:text-[11px] text-emerald-600 dark:text-emerald-300 font-medium mt-0.5 truncate">
             {totalLeads > 0 ? `${Math.round((convertedCount / totalLeads) * 100)}% conversion` : "Active deals"}
           </p>
@@ -383,15 +384,17 @@ const LeadsList = () => {
               }`}
             >
               <span>{tab.label}</span>
-              <span
-                className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono font-medium ${
-                  statusFilter === tab.id
-                    ? "bg-white/20 dark:bg-slate-900/20 text-white"
-                    : "bg-slate-200/70 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300"
-                }`}
-              >
-                {tab.count}
-              </span>
+              {tab.count !== undefined && (
+                <span
+                  className={`text-[10px] px-1.5 py-0.2 rounded-full font-mono font-medium ${
+                    statusFilter === tab.id
+                      ? "bg-white/20 dark:bg-slate-900/20 text-white"
+                      : "bg-slate-200/70 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300"
+                  }`}
+                >
+                  {tab.count}
+                </span>
+              )}
             </button>
           ))}
         </div>
@@ -548,12 +551,12 @@ const LeadsList = () => {
 
                     {/* Home / Move Size from form */}
                     {lead.notes && (
-                      <div className="pt-2 border-t border-slate-200/50 dark:border-slate-800/60 text-xs">
-                        <span className="block text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                      <div className="pt-2 border-t border-slate-200/50 dark:border-slate-800/60 text-xs flex items-baseline gap-1.5">
+                        <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 shrink-0">
                           Move size:
                         </span>
-                        <p className="mt-0.5 line-clamp-2 leading-relaxed text-slate-800 dark:text-slate-200 font-medium">
-                          {lead.notes}
+                        <p className="line-clamp-2 leading-relaxed text-slate-800 dark:text-slate-200 font-medium min-w-0">
+                          {lead.notes.replace(/^move\s*size\s*:\s*/i, "")}
                         </p>
                       </div>
                     )}
