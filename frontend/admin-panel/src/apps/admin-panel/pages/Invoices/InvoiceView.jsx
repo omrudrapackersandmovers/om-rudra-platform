@@ -29,6 +29,7 @@ import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlic
 import { companyConfig, getDocumentCompanyName } from "../../../../configs/company.config";
 import { FormField } from "../../../../components/FormField";
 import { Select } from "../../shared/components/Select";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const InvoiceView = () => {
   const { id } = useParams();
@@ -226,7 +227,7 @@ Thank you for choosing ${company.name || "Om Rudra Packers and Movers"}!`;
             </button>
 
             <a
-              href={`https://wa.me/91${invoice.customerPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+              href={`https://wa.me/${normalizeWhatsAppDigits(invoice.customerPhone)}?text=${encodeURIComponent(
                 whatsAppMessage
               )}`}
               target="_blank"

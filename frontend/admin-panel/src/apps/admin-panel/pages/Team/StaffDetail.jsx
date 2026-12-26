@@ -32,6 +32,8 @@ import {
 import { useUpdateStaffPaymentMutation } from "../../../../store/apiSlices/jobsApiSlice";
 import { FormField } from "../../../../components/FormField";
 import { Select } from "../../shared/components/Select";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const ROLES = [
   { value: "driver", label: "Driver", color: "bg-brand-50 dark:bg-brand-950 text-brand-700 dark:text-brand-300 border-brand-200 dark:border-brand-800" },
@@ -115,9 +117,10 @@ const StaffDetail = () => {
         dailyWage: Number(editForm.dailyWage) || 0,
       }).unwrap();
       setIsEditModalOpen(false);
+      toast.success("Staff profile updated.");
       refetch();
     } catch (err) {
-      alert("Failed to update staff member: " + (err.data?.error || err.message));
+      toast.error("Failed to update staff member: " + getErrorMessage(err));
     }
   };
 
@@ -227,7 +230,7 @@ const StaffDetail = () => {
           </a>
 
           <a
-            href={`https://wa.me/91${staff.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+            href={`https://wa.me/${normalizeWhatsAppDigits(staff.phone)}?text=${encodeURIComponent(
               `Hello ${staff.name}, this is from Om Rudra Packers and Movers Operations Desk.`
             )}`}
             target="_blank"
@@ -643,7 +646,7 @@ const StaffDetail = () => {
               <FormField label="Disbursement Mode">
                 <Select
                   value={payMode}
-                  onChange={(val) => setPayMode(val)}
+                  onChange={(e) => setPayMode(e.target.value)}
                   options={[
                     { value: "cash", label: "Cash In Hand" },
                     { value: "upi", label: "UPI Direct Transfer" },
@@ -725,7 +728,7 @@ const StaffDetail = () => {
                 <FormField label="Staff Role">
                   <Select
                     value={editForm.role}
-                    onChange={(val) => setEditForm({ ...editForm, role: val })}
+                    onChange={(e) => setEditForm({ ...editForm, role: e.target.value })}
                     options={ROLES.map((r) => ({ value: r.value, label: r.label }))}
                   />
                 </FormField>
@@ -765,9 +768,10 @@ const StaffDetail = () => {
                 <FormField label="ID Type">
                   <Select
                     value={editForm.idType}
-                    onChange={(val) => setEditForm({ ...editForm, idType: val })}
+                    onChange={(e) => setEditForm({ ...editForm, idType: e.target.value })}
                     options={[
                       { value: "Aadhaar", label: "Aadhaar Card" },
+                      { value: "PAN", label: "PAN Card" },
                       { value: "Driving License", label: "Driving License" },
                       { value: "Voter ID", label: "Voter ID" },
                     ]}
@@ -796,7 +800,7 @@ const StaffDetail = () => {
               <FormField label="Status">
                 <Select
                   value={editForm.status}
-                  onChange={(val) => setEditForm({ ...editForm, status: val })}
+                  onChange={(e) => setEditForm({ ...editForm, status: e.target.value })}
                   options={[
                     { value: "available", label: "Available" },
                     { value: "on_move", label: "On Move" },

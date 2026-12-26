@@ -20,6 +20,7 @@ import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlic
 import { companyConfig } from "../../../../configs/company.config";
 import { CardGridSkeleton } from "../../shared/components/Skeleton";
 import { exportToCsv } from "../../shared/utils/csvExport";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const InvoicesList = () => {
   const { data: invoices = [], isLoading, isFetching, refetch: fetchInvoices } =
@@ -371,7 +372,7 @@ const InvoicesList = () => {
                 <div className="flex items-center gap-1.5 sm:gap-2">
                   {inv.customerPhone && (
                     <a
-                      href={`https://wa.me/91${inv.customerPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+                      href={`https://wa.me/${normalizeWhatsAppDigits(inv.customerPhone)}?text=${encodeURIComponent(
                         `*Tax Invoice from ${companyName}*\nInvoice No: ${inv.invoiceNumber}\nCustomer: ${inv.customerName}\nTotal: ₹${Number(inv.totalAmount || 0).toLocaleString("en-IN")}\n*Balance Due: ₹${Number(inv.balanceDue || 0).toLocaleString("en-IN")}*\nStatus: ${(inv.paymentStatus || "UNPAID").toUpperCase()}${upiId ? `\n\nPay via UPI: ${upiId}` : ""}\n\nThank you for choosing ${companyName}!`
                       )}`}
                       target="_blank"

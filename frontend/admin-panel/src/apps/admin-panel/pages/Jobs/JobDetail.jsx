@@ -43,6 +43,8 @@ import { useGetStaffQuery } from "../../../../store/apiSlices/staffApiSlice";
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
 import { FormField } from "../../../../components/FormField";
 import { Select } from "../../shared/components/Select";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const JobDetail = () => {
   const { id } = useParams();
@@ -130,8 +132,9 @@ const JobDetail = () => {
         specialNotes: scheduleForm.specialNotes,
       }).unwrap();
       setIsEditScheduleOpen(false);
+      toast.success("Job schedule updated.");
     } catch (err) {
-      alert("Failed to update schedule: " + (err.data?.error || err.message));
+      toast.error("Failed to update schedule: " + getErrorMessage(err));
     }
   };
 
@@ -142,8 +145,9 @@ const JobDetail = () => {
     }
     try {
       await updateJob({ id, status: newStatus }).unwrap();
+      toast.success(`Job status updated to ${newStatus.replaceAll("_", " ")}.`);
     } catch (err) {
-      alert("Failed to update status: " + (err.data?.error || err.message));
+      toast.error("Failed to update status: " + getErrorMessage(err));
     }
   };
 
@@ -151,8 +155,9 @@ const JobDetail = () => {
     try {
       await updateJob({ id, status: "cancelled" }).unwrap();
       setIsCancelConfirmOpen(false);
+      toast.info("Job cancelled.");
     } catch (err) {
-      alert("Failed to cancel job: " + (err.data?.error || err.message));
+      toast.error("Failed to cancel job: " + getErrorMessage(err));
     }
   };
 
@@ -175,8 +180,9 @@ const JobDetail = () => {
       setSelectedVehicleId("");
       setVehicleDriverName("");
       setVehicleDriverPhone("");
+      toast.success("Vehicle assigned to job.");
     } catch (err) {
-      alert("Failed to assign vehicle: " + (err.data?.error || err.message));
+      toast.error("Failed to assign vehicle: " + getErrorMessage(err));
     }
   };
 
@@ -199,8 +205,9 @@ const JobDetail = () => {
       setIsAssignStaffModalOpen(false);
       setSelectedStaffId("");
       setStaffRoleOnJob("");
+      toast.success("Crew member assigned to job.");
     } catch (err) {
-      alert("Failed to assign staff: " + (err.data?.error || err.message));
+      toast.error("Failed to assign staff: " + getErrorMessage(err));
     }
   };
 
@@ -217,8 +224,9 @@ const JobDetail = () => {
       setIsExpenseModalOpen(false);
       setExpenseAmount("");
       setExpenseDesc("");
+      toast.success("Job expense recorded.");
     } catch (err) {
-      alert("Failed to add expense: " + (err.data?.error || err.message));
+      toast.error("Failed to add expense: " + getErrorMessage(err));
     }
   };
 
@@ -235,8 +243,9 @@ const JobDetail = () => {
         paymentNotes: payNotes,
       }).unwrap();
       setIsStaffPayModalOpen(null);
+      toast.success("Staff payment recorded.");
     } catch (err) {
-      alert("Failed to record staff pay: " + (err.data?.error || err.message));
+      toast.error("Failed to record staff pay: " + getErrorMessage(err));
     }
   };
 
@@ -658,7 +667,7 @@ Scheduled Date: ${job.scheduledDate} ${job.scheduledTime ? `at ${job.scheduledTi
         </label>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <a
-            href={`https://wa.me/91${job.customerPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+            href={`https://wa.me/${normalizeWhatsAppDigits(job.customerPhone)}?text=${encodeURIComponent(
               dispatchMessage
             )}`}
             target="_blank"
@@ -670,7 +679,7 @@ Scheduled Date: ${job.scheduledDate} ${job.scheduledTime ? `at ${job.scheduledTi
           </a>
 
           <a
-            href={`https://wa.me/91${job.customerPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+            href={`https://wa.me/${normalizeWhatsAppDigits(job.customerPhone)}?text=${encodeURIComponent(
               reviewMessage
             )}`}
             target="_blank"

@@ -25,6 +25,8 @@ import {
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
 import { CardGridSkeleton } from "../../shared/components/Skeleton";
 import { exportToCsv } from "../../shared/utils/csvExport";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const QuotesList = () => {
   const { data: quotes = [], isLoading, isFetching, refetch: fetchQuotes } =
@@ -38,8 +40,9 @@ const QuotesList = () => {
     if (e) e.stopPropagation();
     try {
       await updateQuoteStatus({ id: quoteId, status: newStatus }).unwrap();
+      toast.success(`Quote status updated to ${newStatus}.`);
     } catch (err) {
-      alert("Failed to update status: " + (err.data?.error || err.message));
+      toast.error("Failed to update status: " + getErrorMessage(err));
     }
   };
 
@@ -357,7 +360,7 @@ const QuotesList = () => {
                 <div className="flex items-center gap-1.5 sm:gap-2">
                   {quote.customerPhone && (
                     <a
-                      href={`https://wa.me/91${quote.customerPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+                      href={`https://wa.me/${normalizeWhatsAppDigits(quote.customerPhone)}?text=${encodeURIComponent(
                         `*Quotation from ${companyName}*\nQuote No: ${quote.quoteNumber}\nCustomer: ${quote.customerName}\nRoute: ${quote.movingFrom} ➔ ${quote.movingTo}\nTotal Estimate: ₹${Number(quote.totalAmount || 0).toLocaleString("en-IN")}\nStatus: ${quote.status.toUpperCase()}\n\nPlease reply or call to confirm your moving date.`
                       )}`}
                       target="_blank"

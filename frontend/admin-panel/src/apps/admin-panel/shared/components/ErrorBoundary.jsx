@@ -92,7 +92,7 @@ ${this.state.errorInfo?.componentStack || "No stack trace available"}
         <div className="min-h-screen bg-slate-50 dark:bg-slate-950 flex items-center justify-center p-4 sm:p-6 lg:p-8 font-sans">
           <div className="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/80 dark:border-slate-700/80 shadow-xl overflow-hidden">
             {/* Header with Emergency Badge */}
-            <div className="p-6 sm:p-8 border-b border-slate-100 dark:border-slate-800 bg-gradient-to-b from-rose-50/50 to-white">
+            <div className="p-6 sm:p-8 border-b border-slate-100 dark:border-slate-800 bg-gradient-to-b from-rose-50/50 to-white dark:from-rose-950/30 dark:to-slate-900">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 rounded-2xl bg-rose-100/80 dark:bg-rose-950/80 border border-rose-200 dark:border-rose-800 flex items-center justify-center text-rose-600 dark:text-rose-300 shrink-0 shadow-2xs">
                   <ShieldAlert className="w-6 h-6" />

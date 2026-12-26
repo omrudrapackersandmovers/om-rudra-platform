@@ -28,6 +28,7 @@ import {
 } from "../../../../store/apiSlices/vehiclesApiSlice";
 import { FormField } from "../../../../components/FormField";
 import { Select } from "../../shared/components/Select";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
 
 const VEHICLE_TYPES = [
   "Tata 407 (Closed Container)",
@@ -101,9 +102,10 @@ const VehicleDetail = () => {
     try {
       await updateVehicle({ id: vehicle.id, ...editForm }).unwrap();
       setIsEditModalOpen(false);
+      toast.success("Vehicle details updated.");
       refetch();
     } catch (err) {
-      alert("Failed to update vehicle: " + (err.data?.error || err.message));
+      toast.error("Failed to update vehicle: " + getErrorMessage(err));
     }
   };
 
@@ -589,7 +591,7 @@ const VehicleDetail = () => {
                 <FormField label="Status">
                   <Select
                     value={editForm.status || "available"}
-                    onChange={(val) => setEditForm({ ...editForm, status: val })}
+                    onChange={(e) => setEditForm({ ...editForm, status: e.target.value })}
                     options={[
                       { value: "available", label: "Available" },
                       { value: "on_move", label: "On Move" },
@@ -603,7 +605,7 @@ const VehicleDetail = () => {
               <FormField label="Vehicle Type">
                 <Select
                   value={editForm.vehicleType || VEHICLE_TYPES[0]}
-                  onChange={(val) => setEditForm({ ...editForm, vehicleType: val })}
+                  onChange={(e) => setEditForm({ ...editForm, vehicleType: e.target.value })}
                   options={VEHICLE_TYPES.map((t) => ({ value: t, label: t }))}
                 />
               </FormField>

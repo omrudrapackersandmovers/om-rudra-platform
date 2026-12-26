@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useMemo } from "react";
+import { useState, useEffect, useRef, useMemo, useCallback } from "react";
 import { useNavigate } from "react-router";
 import {
   Search,
@@ -11,16 +11,39 @@ import {
   FileText,
   Users,
   Settings,
-  Plus,
   ArrowRight,
-  ExternalLink,
-  Phone,
   Briefcase,
+  Contact,
+  LayoutDashboard,
+  Loader2,
 } from "lucide-react";
 import { useGetLeadsQuery } from "../../../../store/apiSlices/leadsApiSlice";
 import { useGetQuotesQuery } from "../../../../store/apiSlices/quotesApiSlice";
 import { useGetJobsQuery } from "../../../../store/apiSlices/jobsApiSlice";
 import { useGetInvoicesQuery } from "../../../../store/apiSlices/invoicesApiSlice";
+
+// Quick navigation pages with relevant specific icons
+const NAV_ITEMS = [
+  { title: "Operations Dashboard", category: "Navigation", path: "/", icon: LayoutDashboard },
+  { title: "Inquiries & Leads", category: "Navigation", path: "/leads", icon: UserCheck },
+  { title: "Customers Directory", category: "Navigation", path: "/customers", icon: Contact },
+  { title: "Contact & Support", category: "Navigation", path: "/support", icon: UserCheck },
+  { title: "Quotations & Estimates", category: "Navigation", path: "/quotes", icon: FileSpreadsheet },
+  { title: "Active Jobs & Dispatch", category: "Navigation", path: "/jobs", icon: Briefcase },
+  { title: "Fleet Management", category: "Navigation", path: "/fleet", icon: Truck },
+  { title: "Crew & Team", category: "Navigation", path: "/team", icon: Users },
+  { title: "Revenue & Finance", category: "Navigation", path: "/finance", icon: TrendingUp },
+  { title: "Tax Invoices & Billing", category: "Navigation", path: "/invoices", icon: Receipt },
+  { title: "Highway Bilties (LR)", category: "Navigation", path: "/bilties", icon: FileText },
+  { title: "System Settings", category: "Navigation", path: "/settings", icon: Settings },
+];
+
+// Quick action shortcuts with relevant document/billing icons instead of generic plus
+const ACTION_ITEMS = [
+  { title: "Create New Quotation", category: "Quick Action", path: "/quotes/new", icon: FileSpreadsheet },
+  { title: "Generate Tax Invoice", category: "Quick Action", path: "/invoices/new", icon: Receipt },
+  { title: "New Consignment Note (Bilty)", category: "Quick Action", path: "/bilties/new", icon: FileText },
+];
 
 const CommandPalette = ({ isOpen, onClose }) => {
   const navigate = useNavigate();
@@ -28,49 +51,40 @@ const CommandPalette = ({ isOpen, onClose }) => {
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
 
+  const handleClose = useCallback(() => {
+    setQuery("");
+    setSelectedIndex(0);
+    onClose();
+  }, [onClose]);
+
   // Prefetch data for instant searching
-  const { data: leads = [] } = useGetLeadsQuery({}, { skip: !isOpen });
-  const { data: quotes = [] } = useGetQuotesQuery({}, { skip: !isOpen });
-  const { data: jobs = [] } = useGetJobsQuery({}, { skip: !isOpen });
-  const { data: invoices = [] } = useGetInvoicesQuery({}, { skip: !isOpen });
+  const { data: leads = [], isLoading: leadsLoading } = useGetLeadsQuery({}, { skip: !isOpen });
+  const { data: quotes = [], isLoading: quotesLoading } = useGetQuotesQuery({}, { skip: !isOpen });
+  const { data: jobs = [], isLoading: jobsLoading } = useGetJobsQuery({}, { skip: !isOpen });
+  const { data: invoices = [], isLoading: invoicesLoading } = useGetInvoicesQuery({}, { skip: !isOpen });
+  const isDataLoading = leadsLoading || quotesLoading || jobsLoading || invoicesLoading;
 
   useEffect(() => {
-    if (isOpen) {
-      setQuery("");
-      setSelectedIndex(0);
-      setTimeout(() => inputRef.current?.focus(), 50);
-    }
+    if (!isOpen) return undefined;
+    const timer = setTimeout(() => inputRef.current?.focus(), 50);
+    return () => clearTimeout(timer);
   }, [isOpen]);
-
-  // Quick navigation pages with relevant specific icons
-  const navItems = [
-    { title: "Inquiries & Leads", category: "Navigation", path: "/leads", icon: UserCheck },
-    { title: "Contact & Support", category: "Navigation", path: "/support", icon: UserCheck },
-    { title: "Quotations & Estimates", category: "Navigation", path: "/quotes", icon: FileSpreadsheet },
-    { title: "Active Jobs & Dispatch", category: "Navigation", path: "/jobs", icon: Briefcase },
-    { title: "Fleet Management", category: "Navigation", path: "/fleet", icon: Truck },
-    { title: "Crew & Team", category: "Navigation", path: "/team", icon: Users },
-    { title: "Revenue & Finance", category: "Navigation", path: "/finance", icon: TrendingUp },
-    { title: "Tax Invoices & Billing", category: "Navigation", path: "/invoices", icon: Receipt },
-    { title: "Highway Bilties (LR)", category: "Navigation", path: "/bilties", icon: FileText },
-    { title: "System Settings", category: "Navigation", path: "/settings", icon: Settings },
-  ];
-
-  // Quick action shortcuts with relevant document/billing icons instead of generic plus
-  const actionItems = [
-    { title: "Create New Quotation", category: "Quick Action", path: "/quotes/new", icon: FileSpreadsheet },
-    { title: "Generate Tax Invoice", category: "Quick Action", path: "/invoices/new", icon: Receipt },
-    { title: "New Consignment Note (Bilty)", category: "Quick Action", path: "/bilties/new", icon: FileText },
-  ];
 
   // Search filtered results
   const searchResults = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) {
-      return [...actionItems, ...navItems.slice(0, 4)];
+      return [...ACTION_ITEMS, ...NAV_ITEMS.slice(0, 4)];
     }
 
     const results = [];
+
+    // Search Quick Actions
+    ACTION_ITEMS.forEach((a) => {
+      if (a.title.toLowerCase().includes(q)) {
+        results.push(a);
+      }
+    });
 
     // Search Leads
     leads.forEach((l) => {
@@ -134,10 +148,11 @@ const CommandPalette = ({ isOpen, onClose }) => {
         (inv.customerName && inv.customerName.toLowerCase().includes(q)) ||
         (inv.customerPhone && inv.customerPhone.includes(q));
       if (match) {
+        const invoiceAmount = Number(inv.totalAmount ?? inv.grandTotal) || 0;
         results.push({
           id: `inv-${inv.id}`,
           title: inv.customerName,
-          subtitle: `Invoice #${inv.invoiceNumber || inv.id} • ₹${(Number(inv.grandTotal) || 0).toLocaleString("en-IN")}`,
+          subtitle: `Invoice #${inv.invoiceNumber || inv.id} • ₹${invoiceAmount.toLocaleString("en-IN")}`,
           category: "Invoices",
           path: `/invoices/${inv.id}`,
           icon: Receipt,
@@ -146,7 +161,7 @@ const CommandPalette = ({ isOpen, onClose }) => {
     });
 
     // Search Navigation
-    navItems.forEach((n) => {
+    NAV_ITEMS.forEach((n) => {
       if (n.title.toLowerCase().includes(q)) {
         results.push(n);
       }
@@ -162,7 +177,7 @@ const CommandPalette = ({ isOpen, onClose }) => {
 
       if (e.key === "Escape") {
         e.preventDefault();
-        onClose();
+        handleClose();
       } else if (e.key === "ArrowDown") {
         e.preventDefault();
         setSelectedIndex((prev) => (prev + 1) % Math.max(1, searchResults.length));
@@ -173,29 +188,38 @@ const CommandPalette = ({ isOpen, onClose }) => {
         e.preventDefault();
         if (searchResults[selectedIndex]) {
           navigate(searchResults[selectedIndex].path);
-          onClose();
+          handleClose();
         }
       }
     };
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, searchResults, selectedIndex, navigate, onClose]);
+  }, [isOpen, searchResults, selectedIndex, navigate, handleClose]);
 
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[80] bg-slate-900/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 sm:pt-20 animate-in fade-in duration-150">
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-label="Quick command palette"
+      className="fixed inset-0 z-[80] bg-slate-900/60 backdrop-blur-xs flex items-start justify-center p-3 sm:p-6 sm:pt-20 animate-in fade-in duration-150"
+    >
       <div
         className="fixed inset-0"
-        onClick={onClose}
+        onClick={handleClose}
         aria-hidden="true"
       />
 
       <div className="relative bg-white dark:bg-slate-900 w-full max-w-xl rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden flex flex-col max-h-[85vh] animate-in zoom-in-95 duration-150">
         {/* Search Input Bar */}
         <div className="flex items-center px-4 py-3.5 border-b border-slate-100 dark:border-slate-800 gap-3">
-          <Search className="w-5 h-5 text-slate-400 shrink-0" />
+          {isDataLoading ? (
+            <Loader2 className="w-5 h-5 text-brand-600 dark:text-brand-300 animate-spin shrink-0" />
+          ) : (
+            <Search className="w-5 h-5 text-slate-400 shrink-0" />
+          )}
           <input
             ref={inputRef}
             type="text"
@@ -209,11 +233,14 @@ const CommandPalette = ({ isOpen, onClose }) => {
           />
           {query && (
             <button
+              type="button"
+              aria-label="Clear search"
               onClick={() => {
                 setQuery("");
+                setSelectedIndex(0);
                 inputRef.current?.focus();
               }}
-              className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 p-1"
+              className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 p-1 cursor-pointer"
             >
               <X className="w-4 h-4" />
             </button>
@@ -227,8 +254,17 @@ const CommandPalette = ({ isOpen, onClose }) => {
         <div className="flex-1 overflow-y-auto p-2 space-y-1">
           {searchResults.length === 0 ? (
             <div className="py-12 text-center text-slate-400 space-y-2">
-              <p className="text-sm font-medium">No results found for "{query}"</p>
-              <p className="text-xs text-slate-400">Try searching by customer name, phone number, or job reference</p>
+              {isDataLoading ? (
+                <>
+                  <Loader2 className="w-5 h-5 animate-spin text-brand-600 dark:text-brand-300 mx-auto" />
+                  <p className="text-sm font-medium">Searching records...</p>
+                </>
+              ) : (
+                <>
+                  <p className="text-sm font-medium">No results found for "{query}"</p>
+                  <p className="text-xs text-slate-400">Try searching by customer name, phone number, or job reference</p>
+                </>
+              )}
             </div>
           ) : (
             searchResults.map((item, idx) => {
@@ -240,7 +276,7 @@ const CommandPalette = ({ isOpen, onClose }) => {
                   onMouseEnter={() => setSelectedIndex(idx)}
                   onClick={() => {
                     navigate(item.path);
-                    onClose();
+                    handleClose();
                   }}
                   className={`flex items-center justify-between px-3 py-2.5 rounded-xl cursor-pointer transition-all ${
                     isSelected ? "bg-brand-50 dark:bg-brand-950 text-brand-900 dark:text-brand-300 font-medium" : "hover:bg-slate-50 dark:hover:bg-slate-950 text-slate-700 dark:text-slate-200"

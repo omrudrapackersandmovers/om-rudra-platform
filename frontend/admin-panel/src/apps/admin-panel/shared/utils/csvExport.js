@@ -1,10 +1,12 @@
+import { toast } from "./toast";
+
 /**
  * Universal CSV Export Helper for Admin Panel
  * Handles escaping, UTF-8 BOM for MS Excel compatibility, and auto-download.
  */
 export function exportToCsv(filename, columns, data) {
   if (!data || !data.length) {
-    alert("No records available to export.");
+    toast.info("No records available to export.");
     return;
   }
 
@@ -31,4 +33,5 @@ export function exportToCsv(filename, columns, data) {
   link.click();
   document.body.removeChild(link);
   URL.revokeObjectURL(url);
+  toast.success(`Exported ${data.length} ${data.length === 1 ? "record" : "records"} to CSV.`);
 }

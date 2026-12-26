@@ -28,6 +28,8 @@ import {
   useGetLeadPipelineQuery,
   useUpdateLeadMutation,
 } from "../../../../store/apiSlices/leadsApiSlice";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const LeadDetail = () => {
   const { id } = useParams();
@@ -58,8 +60,9 @@ const LeadDetail = () => {
   const handleStatusChange = async (newStatus) => {
     try {
       await updateLead({ id, status: newStatus }).unwrap();
+      toast.success(`Lead status updated to ${newStatus.replaceAll("_", " ")}.`);
     } catch (err) {
-      alert("Failed to update lead status: " + (err.data?.error || err.message));
+      toast.error("Failed to update lead status: " + getErrorMessage(err));
     }
   };
 
@@ -67,8 +70,9 @@ const LeadDetail = () => {
     try {
       await updateLead({ id, notes }).unwrap();
       setIsEditingNotes(false);
+      toast.success("Lead notes saved.");
     } catch (err) {
-      alert("Failed to save notes: " + (err.data?.error || err.message));
+      toast.error("Failed to save notes: " + getErrorMessage(err));
     }
   };
 
@@ -190,7 +194,7 @@ const LeadDetail = () => {
                 <span>+91 {lead.phone}</span>
               </a>
               <a
-                href={`https://wa.me/91${lead.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+                href={`https://wa.me/${normalizeWhatsAppDigits(lead.phone)}?text=${encodeURIComponent(
                   `Hello ${lead.name}, this is from Om Rudra Packers and Movers regarding your relocation inquiry.`
                 )}`}
                 target="_blank"

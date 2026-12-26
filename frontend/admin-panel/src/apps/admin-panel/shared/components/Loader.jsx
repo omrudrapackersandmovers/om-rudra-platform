@@ -1,6 +1,29 @@
-import React from "react";
 import { Loader2, Truck } from "lucide-react";
 import { companyConfig } from "../../../../configs/company.config";
+
+const SIZE_CLASSES = {
+  sm: {
+    inlineIcon: "w-3 h-3",
+    inlineText: "text-[11px]",
+    cardBox: "w-10 h-10",
+    cardIcon: "w-5 h-5",
+    logoBox: "w-11 h-11 p-2",
+  },
+  md: {
+    inlineIcon: "w-3.5 h-3.5",
+    inlineText: "text-xs",
+    cardBox: "w-12 h-12",
+    cardIcon: "w-6 h-6",
+    logoBox: "w-14 h-14 p-2.5",
+  },
+  lg: {
+    inlineIcon: "w-4 h-4",
+    inlineText: "text-sm",
+    cardBox: "w-14 h-14",
+    cardIcon: "w-7 h-7",
+    logoBox: "w-16 h-16 p-3",
+  },
+};
 
 /**
  * Enterprise Logistics Loader Component
@@ -18,15 +41,17 @@ const Loader = ({
   showLogo = true,
   className = "",
 }) => {
+  const sizes = SIZE_CLASSES[size] || SIZE_CLASSES.md;
+
   // Inline compact variant
   if (variant === "inline") {
     return (
       <div
         role="status"
         aria-live="polite"
-        className={`inline-flex items-center gap-2 text-slate-500 dark:text-slate-400 font-medium text-xs ${className}`}
+        className={`inline-flex items-center gap-2 text-slate-500 dark:text-slate-400 font-medium ${sizes.inlineText} ${className}`}
       >
-        <Loader2 className="w-3.5 h-3.5 animate-spin text-brand-600 dark:text-brand-300" />
+        <Loader2 className={`${sizes.inlineIcon} animate-spin text-brand-600 dark:text-brand-300`} />
         {message && <span>{message}</span>}
       </div>
     );
@@ -41,8 +66,8 @@ const Loader = ({
         className={`bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 p-8 sm:p-12 text-center flex flex-col items-center justify-center space-y-3 shadow-2xs ${className}`}
       >
         <div className="relative">
-          <div className="w-12 h-12 rounded-2xl bg-brand-50 dark:bg-brand-950 border border-brand-100 dark:border-brand-800 flex items-center justify-center text-brand-600 dark:text-brand-300">
-            <Loader2 className="w-6 h-6 animate-spin text-brand-600 dark:text-brand-300" />
+          <div className={`${sizes.cardBox} rounded-2xl bg-brand-50 dark:bg-brand-950 border border-brand-100 dark:border-brand-800 flex items-center justify-center text-brand-600 dark:text-brand-300`}>
+            <Loader2 className={`${sizes.cardIcon} animate-spin text-brand-600 dark:text-brand-300`} />
           </div>
           <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-brand-600 text-white flex items-center justify-center shadow-xs">
             <Truck className="w-2.5 h-2.5" />
@@ -77,7 +102,7 @@ const Loader = ({
             <div className="absolute inset-0 -m-3 border-2 border-brand-100 dark:border-brand-800 border-t-brand-600 rounded-full animate-spin" />
             
             {/* Inner Brand Avatar / Icon */}
-            <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-900 to-slate-900 p-2.5 flex items-center justify-center shadow-md relative z-10">
+            <div className={`${sizes.logoBox} rounded-2xl bg-gradient-to-br from-brand-900 to-slate-900 flex items-center justify-center shadow-md relative z-10`}>
               <img
                 src={companyConfig.logo.primary}
                 alt={companyConfig.name}

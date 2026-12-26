@@ -21,6 +21,7 @@ import {
 import { useGetLeadsQuery } from "../../../../store/apiSlices/leadsApiSlice";
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
 import { exportToCsv } from "../../shared/utils/csvExport";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 export default function CustomersList({ customers, search, setSearch, refetch, isFetching }) {
   const navigate = useNavigate();
@@ -75,7 +76,7 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
       { header: "Total Enquiries", accessor: (c) => counts.get(c.id) || 0 },
       { header: "Repeat Customer", accessor: (c) => ((counts.get(c.id) || 0) > 1 ? "Yes" : "No") },
     ];
-    exportToCsv("om-rudra-customers.csv", columns, filtered);
+    exportToCsv("om-rudra-customers", columns, filtered);
   };
 
   return (
@@ -390,7 +391,7 @@ export default function CustomersList({ customers, search, setSearch, refetch, i
                     </a>
 
                     <a
-                      href={`https://wa.me/91${customer.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+                      href={`https://wa.me/${normalizeWhatsAppDigits(customer.phone)}?text=${encodeURIComponent(
                         `Hello ${customer.name}, greetings from ${companyName}! How can we assist you with your moving and transport requirements today?`
                       )}`}
                       target="_blank"

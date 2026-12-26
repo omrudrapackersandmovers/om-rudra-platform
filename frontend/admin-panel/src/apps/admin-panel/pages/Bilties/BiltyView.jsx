@@ -14,6 +14,7 @@ import {
 import { useGetBiltyByIdQuery } from "../../../../store/apiSlices/biltiesApiSlice";
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
 import { companyConfig, getDocumentCompanyName } from "../../../../configs/company.config";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const BiltyView = () => {
   const { id } = useParams();
@@ -117,7 +118,7 @@ Emergency Transport Helpline: ${company.phone || "+91 7033488691"}`;
           </button>
 
           <a
-            href={`https://wa.me/91${bilty.consignorPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+            href={`https://wa.me/${normalizeWhatsAppDigits(bilty.consignorPhone)}?text=${encodeURIComponent(
               whatsAppMessage
             )}`}
             target="_blank"

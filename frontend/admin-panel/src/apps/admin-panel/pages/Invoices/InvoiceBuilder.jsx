@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from "react";
-import { useNavigate, useSearchParams, Link } from "react-router";
-import { ArrowLeft, Receipt, Building2, Calculator, ShieldCheck, AlertCircle, Loader2, Truck } from "lucide-react";
+import { useState } from "react";
+import { useNavigate, useSearchParams } from "react-router";
+import { ArrowLeft, Receipt, Building2, Calculator, AlertCircle, Loader2, Truck } from "lucide-react";
 import { useCreateInvoiceMutation } from "../../../../store/apiSlices/invoicesApiSlice";
 import { useGetJobByIdQuery } from "../../../../store/apiSlices/jobsApiSlice";
 import { useGetSettingsQuery } from "../../../../store/apiSlices/settingsApiSlice";
@@ -11,7 +11,7 @@ import { Select } from "../../shared/components/Select";
 const InvoiceBuilder = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
-  const { isDirty, setIsDirty, confirmNavigation, UnsavedModal } = useUnsavedChanges(navigate);
+  const { setIsDirty, confirmNavigation, UnsavedModal } = useUnsavedChanges(navigate);
 
   const jobId = searchParams.get("jobId") || "";
   const { data: job } = useGetJobByIdQuery(jobId, { skip: !jobId });
@@ -22,13 +22,8 @@ const InvoiceBuilder = () => {
   const [customerGstin, setCustomerGstin] = useState("");
   const [pickupAddress, setPickupAddress] = useState(searchParams.get("pickup") || "");
   const [deliveryAddress, setDeliveryAddress] = useState(searchParams.get("delivery") || "");
-  const [sacCode, setSacCode] = useState("9965");
-
-  useEffect(() => {
-    if (dbSettings?.sacCode) {
-      setSacCode(dbSettings.sacCode);
-    }
-  }, [dbSettings]);
+  const [sacCodeOverride, setSacCodeOverride] = useState(null);
+  const sacCode = sacCodeOverride ?? dbSettings?.sacCode ?? "9965";
 
   const [subtotal, setSubtotal] = useState("");
   const [gstRate, setGstRate] = useState(18); // 0, 5, 18
@@ -63,7 +58,8 @@ const InvoiceBuilder = () => {
     if (!Number.isFinite(Number(subtotal)) || Number(subtotal) <= 0) errs.subtotal = "Subtotal must be greater than 0";
     if (!Number.isFinite(Number(advancePaid)) || Number(advancePaid) < 0) errs.advancePaid = "Advance payment cannot be negative";
     else if (Number(advancePaid) > totalAmount) errs.advancePaid = "Advance payment cannot exceed the invoice total";
-    if (customerGstin.trim() && !/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/.test(customerGstin.trim())) {
+    const normalizedGstin = customerGstin.trim().toUpperCase();
+    if (normalizedGstin && !/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/.test(normalizedGstin)) {
       errs.customerGstin = "Invalid GSTIN format (e.g. 20AAAAA0000A1Z5)";
     }
 
@@ -82,7 +78,7 @@ const InvoiceBuilder = () => {
         quoteId: job?.quoteId ? Number(job.quoteId) : undefined,
         customerName,
         customerPhone,
-        customerGstin: customerGstin || undefined,
+        customerGstin: customerGstin.trim().toUpperCase() || undefined,
         pickupAddress,
         deliveryAddress,
         sacCode,
@@ -182,7 +178,10 @@ const InvoiceBuilder = () => {
               <input
                 type="text"
                 value={customerGstin}
-                onChange={handleFieldChange(setCustomerGstin)}
+                onChange={(e) => {
+                  setCustomerGstin(e.target.value.toUpperCase());
+                  setIsDirty(true);
+                }}
                 placeholder="e.g. 20AAAAA0000A1Z5"
                 className="w-full px-3.5 py-2.5 border border-slate-300 dark:border-slate-600 rounded-xl text-xs sm:text-sm font-mono uppercase focus:border-brand-500 focus:ring-1 focus:ring-brand-500 outline-none"
               />
@@ -193,7 +192,7 @@ const InvoiceBuilder = () => {
                 type="text"
                 placeholder="Enter HSN / SAC code"
                 value={sacCode}
-                onChange={handleFieldChange(setSacCode)}
+                onChange={handleFieldChange(setSacCodeOverride)}
                 className="w-full px-3.5 py-2.5 border border-slate-300 dark:border-slate-600 rounded-xl text-xs sm:text-sm font-mono focus:border-brand-500 focus:ring-1 focus:ring-brand-500 outline-none"
               />
             </FormField>

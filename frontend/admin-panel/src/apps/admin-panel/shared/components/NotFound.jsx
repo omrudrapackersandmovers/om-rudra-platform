@@ -1,4 +1,3 @@
-import React from "react";
 import { Link, useNavigate } from "react-router";
 import { ArrowLeft, Home, FileQuestion, Users, FileSpreadsheet, Truck } from "lucide-react";
 import { companyConfig } from "../../../../configs/company.config";
@@ -63,7 +62,7 @@ const NotFound = () => {
             <span>Go Back</span>
           </button>
           <Link
-            to="/leads"
+            to="/"
             className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-semibold shadow-xs shadow-brand-500/20 transition-all"
           >
             <Home className="w-3.5 h-3.5" />

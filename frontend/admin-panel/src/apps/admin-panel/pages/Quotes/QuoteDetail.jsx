@@ -35,6 +35,8 @@ import { useGetVehiclesQuery } from "../../../../store/apiSlices/vehiclesApiSlic
 import { useGetStaffQuery } from "../../../../store/apiSlices/staffApiSlice";
 import { FormField } from "../../../../components/FormField";
 import { Select } from "../../shared/components/Select";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const QuoteDetail = () => {
   const { id } = useParams();
@@ -130,8 +132,9 @@ const QuoteDetail = () => {
   const handleUpdateStatus = async (status) => {
     try {
       await updateQuoteStatus({ id, status }).unwrap();
+      toast.success(`Quote status updated to ${status}.`);
     } catch (err) {
-      alert("Failed to update quote status: " + (err.data?.error || err.message));
+      toast.error("Failed to update quote status: " + getErrorMessage(err));
     }
   };
 
@@ -309,7 +312,7 @@ Govt Approved & Verified Mover.`;
           {/* Secondary Action Row: WhatsApp, Download PDF, Edit, Delete */}
           <div className="flex items-center gap-1.5 w-full sm:w-auto justify-end">
             <a
-              href={`https://wa.me/91${quote.customerPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+              href={`https://wa.me/${normalizeWhatsAppDigits(quote.customerPhone)}?text=${encodeURIComponent(
                 whatsAppMessage
               )}`}
               target="_blank"

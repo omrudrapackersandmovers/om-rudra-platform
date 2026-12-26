@@ -29,6 +29,7 @@ import {
 import { useEffect, useState } from "react";
 import EmailActivity from "./EmailActivity";
 import { useAuth } from "../../../../store/AuthContext";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
 import { api, setAuthToken } from "../../../../util/api";
 import {
   useGetSettingsQuery,
@@ -361,8 +362,9 @@ const Settings = () => {
       document.body.appendChild(downloadAnchor);
       downloadAnchor.click();
       downloadAnchor.remove();
+      toast.success("Backup exported successfully.");
     } catch (err) {
-      alert("Failed to export backup data: " + err.message);
+      toast.error("Failed to export backup data: " + getErrorMessage(err));
     } finally {
       setExporting(false);
     }
@@ -1531,7 +1533,7 @@ const Settings = () => {
 
         {activeTab === "emails" && <EmailActivity />}
         {/* Save Bar at Bottom */}
-        {activeTab !== "backup" && activeTab !== "emails" && (
+        {activeTab !== "backup" && activeTab !== "emails" && activeTab !== "security" && (
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-3 pt-4 border-t border-slate-200/80 dark:border-slate-700/80">
             {savedSuccess && (
               <span className="text-xs text-emerald-600 dark:text-emerald-300 font-semibold flex items-center justify-center gap-1.5">
@@ -1541,10 +1543,11 @@ const Settings = () => {
             )}
             <button
               type="submit"
-              className="w-full sm:w-auto flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-xl shadow-xs shadow-brand-500/20 transition-all cursor-pointer"
+              disabled={isSaving}
+              className="w-full sm:w-auto flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-xl shadow-xs shadow-brand-500/20 transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
             >
-              <Save className="w-4 h-4" />
-              <span>Save All Changes</span>
+              <Save className={`w-4 h-4 ${isSaving ? "animate-pulse" : ""}`} />
+              <span>{isSaving ? "Saving..." : "Save All Changes"}</span>
             </button>
           </div>
         )}

@@ -170,8 +170,11 @@ export const Select = ({
     }
 
     if (e.key === "Escape") {
-      e.preventDefault();
-      setIsOpen(false);
+      if (isOpen) {
+        e.preventDefault();
+        e.stopPropagation();
+        setIsOpen(false);
+      }
       return;
     }
 
@@ -226,7 +229,6 @@ export const Select = ({
     <div
       ref={containerRef}
       className={`relative inline-block w-full text-left ${containerClassName || className}`}
-      {...restProps}
     >
       {/* Hidden input for HTML5 required form validation */}
       {required && (
@@ -251,6 +253,7 @@ export const Select = ({
         onKeyDown={handleKeyDown}
         aria-haspopup="listbox"
         aria-expanded={isOpen}
+        {...restProps}
         className={`w-full min-h-[42px] px-3.5 py-2.5 text-xs sm:text-sm rounded-xl font-normal transition-all duration-150 select-none cursor-pointer flex items-center justify-between gap-2 border text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600 disabled:opacity-60 disabled:cursor-not-allowed ${defaultBg} ${defaultBorder} ${buttonClassName}`}
       >
         <span className={`truncate text-left flex-1 ${!selectedOption && !value ? "text-slate-400" : ""}`}>

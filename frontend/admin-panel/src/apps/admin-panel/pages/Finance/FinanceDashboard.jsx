@@ -26,7 +26,9 @@ import {
 import { useUpdateStaffPaymentMutation } from "../../../../store/apiSlices/jobsApiSlice";
 import { FormField } from "../../../../components/FormField";
 import { KpiGridSkeleton } from "../../shared/components/Skeleton";
+import NumberFlow from "../../shared/components/NumberFlow";
 import { Select } from "../../shared/components/Select";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
 import {
   ResponsiveContainer,
   BarChart,
@@ -107,10 +109,11 @@ const FinanceDashboard = () => {
         paymentNotes: payNotes || "Cleared from Finance Payroll Dashboard",
       }).unwrap();
       setSelectedPayroll(null);
+      toast.success("Staff wage payment recorded.");
       refetchPayroll();
       refetchSummary();
     } catch (err) {
-      alert("Failed to record pay: " + (err.data?.error || err.message));
+      toast.error("Failed to record pay: " + getErrorMessage(err));
     }
   };
 
@@ -153,10 +156,10 @@ const FinanceDashboard = () => {
               <Receipt className="w-4 h-4 text-brand-600 dark:text-brand-300 shrink-0" />
             </div>
             <div className="text-lg sm:text-2xl font-black text-slate-900 dark:text-slate-100 font-mono truncate">
-              ₹{(summary?.totalRevenue || 0).toLocaleString("en-IN")}
+              <NumberFlow value={summary?.totalRevenue || 0} prefix="₹" />
             </div>
             <p className="text-[10px] sm:text-[11px] text-slate-400 truncate">
-              This Month: <strong>₹{(summary?.thisMonthRevenue || 0).toLocaleString("en-IN")}</strong>
+              This Month: <strong><NumberFlow value={summary?.thisMonthRevenue || 0} prefix="₹" /></strong>
             </p>
           </div>
 
@@ -166,7 +169,7 @@ const FinanceDashboard = () => {
               <CheckCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-300 shrink-0" />
             </div>
             <div className="text-lg sm:text-2xl font-black text-emerald-700 dark:text-emerald-300 font-mono truncate">
-              ₹{(summary?.totalCollected || 0).toLocaleString("en-IN")}
+              <NumberFlow value={summary?.totalCollected || 0} prefix="₹" />
             </div>
             <p className="text-[10px] sm:text-[11px] text-emerald-600 dark:text-emerald-300 font-medium truncate">Cleared customer receipts</p>
           </div>
@@ -177,7 +180,7 @@ const FinanceDashboard = () => {
               <AlertCircle className="w-4 h-4 text-amber-600 dark:text-amber-300 shrink-0" />
             </div>
             <div className="text-lg sm:text-2xl font-black text-amber-600 dark:text-amber-300 font-mono truncate">
-              ₹{(summary?.totalOutstanding || 0).toLocaleString("en-IN")}
+              <NumberFlow value={summary?.totalOutstanding || 0} prefix="₹" />
             </div>
             <p className="text-[10px] sm:text-[11px] text-slate-400 truncate">Pending customer balance</p>
           </div>
@@ -188,10 +191,10 @@ const FinanceDashboard = () => {
               <Users className="w-4 h-4 text-rose-500 shrink-0" />
             </div>
             <div className="text-lg sm:text-2xl font-black text-rose-600 dark:text-rose-300 font-mono truncate">
-              ₹{(summary?.pendingStaffWages || 0).toLocaleString("en-IN")}
+              <NumberFlow value={summary?.pendingStaffWages || 0} prefix="₹" />
             </div>
             <p className="text-[10px] sm:text-[11px] text-slate-400 truncate">
-              Total Paid: <strong>₹{(summary?.totalStaffPaid || 0).toLocaleString("en-IN")}</strong>
+              Total Paid: <strong><NumberFlow value={summary?.totalStaffPaid || 0} prefix="₹" /></strong>
             </p>
           </div>
         </div>
@@ -221,7 +224,12 @@ const FinanceDashboard = () => {
             </div>
           </div>
 
-          {chartData.length > 0 ? (
+          {monthlyLoading ? (
+            <div className="h-60 sm:h-72 w-full flex items-center justify-center gap-2 text-slate-400 text-xs">
+              <Loader2 className="w-4 h-4 animate-spin text-brand-600 dark:text-brand-300" />
+              <span>Loading monthly revenue...</span>
+            </div>
+          ) : chartData.length > 0 ? (
             <div className="h-60 sm:h-72 w-full pt-2">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData} margin={{ top: 12, right: 12, left: -10, bottom: 0 }}>
@@ -268,7 +276,16 @@ const FinanceDashboard = () => {
               </span>
             </div>
 
-            {topRoutes.length > 0 ? (
+            {routesLoading ? (
+              <div className="space-y-2.5 py-2">
+                {[0, 1, 2].map((idx) => (
+                  <div
+                    key={idx}
+                    className="h-20 rounded-xl bg-slate-100 dark:bg-slate-800/70 animate-pulse"
+                  />
+                ))}
+              </div>
+            ) : topRoutes.length > 0 ? (
               <div className="space-y-2.5">
                 {topRoutes.slice(0, 5).map((r, idx) => {
                   const parts = (r.route || "").split(/→|➔/);
@@ -352,7 +369,12 @@ const FinanceDashboard = () => {
           </div>
         </div>
 
-        {pendingPayroll.length > 0 ? (
+        {payrollLoading ? (
+          <div className="py-10 flex items-center justify-center gap-2 text-slate-400 text-xs border border-slate-100 dark:border-slate-800 rounded-xl">
+            <Loader2 className="w-4 h-4 animate-spin text-brand-600 dark:text-brand-300" />
+            <span>Loading pending payroll...</span>
+          </div>
+        ) : pendingPayroll.length > 0 ? (
           <div className="border border-slate-200 dark:border-slate-700 rounded-xl overflow-x-auto text-xs">
             <table className="w-full min-w-[700px]">
               <thead className="bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-300 font-semibold border-b border-slate-200 dark:border-slate-700">

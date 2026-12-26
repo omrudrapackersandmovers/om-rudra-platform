@@ -37,6 +37,8 @@ import { FormField } from "../../../../components/FormField";
 import { CardGridSkeleton } from "../../shared/components/Skeleton";
 import { exportToCsv } from "../../shared/utils/csvExport";
 import { Select } from "../../shared/components/Select";
+import { getErrorMessage, toast } from "../../shared/utils/toast";
+import { normalizeWhatsAppDigits } from "../../shared/utils/phone";
 
 const LeadsList = () => {
   const [statusFilter, setStatusFilter] = useState("all");
@@ -73,7 +75,7 @@ const LeadsList = () => {
 
   const { data: dbSettings } = useGetSettingsQuery();
   const companyName = dbSettings?.name || "Om Rudra Packers and Movers";
-  const [createManualLead] = useCreateManualLeadMutation();
+  const [createManualLead, { isLoading: creatingLead }] = useCreateManualLeadMutation();
   const [updateLead] = useUpdateLeadMutation();
 
   const [searchQuery, setSearchQuery] = useState("");
@@ -124,16 +126,18 @@ const LeadsList = () => {
       if (selectedLead && selectedLead.id === leadId) {
         setSelectedLead((prev) => ({ ...prev, status: newStatus }));
       }
+      toast.success(`Lead status updated to ${newStatus.replaceAll("_", " ")}.`);
     } catch (err) {
-      alert("Failed to update status: " + (err.data?.error || err.message));
+      toast.error("Failed to update status: " + getErrorMessage(err));
     }
   };
 
   const handleSaveNotes = async (leadId, notes) => {
     try {
       await updateLead({ id: leadId, notes }).unwrap();
+      toast.success("Notes saved.");
     } catch (err) {
-      alert("Failed to save notes: " + (err.data?.error || err.message));
+      toast.error("Failed to save notes: " + getErrorMessage(err));
     }
   };
 
@@ -571,7 +575,7 @@ const LeadsList = () => {
                       </a>
 
                       <a
-                        href={`https://wa.me/91${lead.phone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(
+                        href={`https://wa.me/${normalizeWhatsAppDigits(lead.phone)}?text=${encodeURIComponent(
                           `Hello ${lead.name}, greetings from ${companyName}! We received your shifting inquiry for ${lead.movingFrom} to ${lead.movingTo}. How can we assist you with best rates today?`
                         )}`}
                         target="_blank"
@@ -823,16 +827,23 @@ const LeadsList = () => {
               <div className="p-3.5 sm:p-4 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 sm:bg-slate-50/60 dark:sm:bg-slate-950/60 flex items-center justify-end gap-2.5 shrink-0 pb-[max(env(safe-area-inset-bottom),0.875rem)]">
                 <button
                   type="button"
-                  onClick={() => setIsAddModalOpen(false)}
-                  className="flex-1 sm:flex-initial px-4 py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold rounded-xl transition-colors cursor-pointer text-xs sm:text-sm text-center"
+                  disabled={creatingLead}
+                  onClick={() => {
+                    setIsAddModalOpen(false);
+                    setLeadErrors({});
+                    setLeadSubmitError("");
+                  }}
+                  className="flex-1 sm:flex-initial px-4 py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold rounded-xl transition-colors cursor-pointer text-xs sm:text-sm text-center disabled:opacity-50"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="flex-1 sm:flex-initial px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-xl shadow-xs transition-colors cursor-pointer text-xs sm:text-sm text-center"
+                  disabled={creatingLead}
+                  className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold rounded-xl shadow-xs transition-colors cursor-pointer text-xs sm:text-sm text-center disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  Save Lead Record
+                  {creatingLead && <Loader2 className="w-4 h-4 animate-spin" />}
+                  <span>{creatingLead ? "Saving..." : "Save Lead Record"}</span>
                 </button>
               </div>
             </form>
