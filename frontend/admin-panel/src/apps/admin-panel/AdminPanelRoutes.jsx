@@ -1,32 +1,35 @@
-import Customers from "./pages/Customers/Customers";
-import React from "react";
+import { lazy, Suspense } from "react";
 import { Route, Routes, Navigate } from "react-router";
 
 import { useAuth } from "../../store/AuthContext";
 import AdminPanelLayout from "./AdminPanelLayout";
-import Login from "./pages/Auth/Login";
-import LeadsList from "./pages/Leads/LeadsList";
-import SupportInbox from "./pages/Support/SupportInbox";
-import LeadDetail from "./pages/Leads/LeadDetail";
-import QuotesList from "./pages/Quotes/QuotesList";
-import QuoteBuilder from "./pages/Quotes/QuoteBuilder";
-import QuoteDetail from "./pages/Quotes/QuoteDetail";
-import JobsList from "./pages/Jobs/JobsList";
-import JobDetail from "./pages/Jobs/JobDetail";
-import FleetManagement from "./pages/Fleet/FleetManagement";
-import VehicleDetail from "./pages/Fleet/VehicleDetail";
-import TeamManagement from "./pages/Team/TeamManagement";
-import StaffDetail from "./pages/Team/StaffDetail";
-import InvoicesList from "./pages/Invoices/InvoicesList";
-import InvoiceBuilder from "./pages/Invoices/InvoiceBuilder";
-import InvoiceView from "./pages/Invoices/InvoiceView";
-import BiltiesList from "./pages/Bilties/BiltiesList";
-import BiltyBuilder from "./pages/Bilties/BiltyBuilder";
-import BiltyView from "./pages/Bilties/BiltyView";
-import FinanceDashboard from "./pages/Finance/FinanceDashboard";
-import Settings from "./pages/Settings/Settings";
 import NotFound from "./shared/components/NotFound";
 import Loader from "./shared/components/Loader";
+
+const Dashboard = lazy(() => import("./pages/Dashboard/Dashboard"));
+const Customers = lazy(() => import("./pages/Customers/Customers"));
+const AppSettings = lazy(() => import("../../pwa/AppSettings"));
+const Login = lazy(() => import("./pages/Auth/Login"));
+const LeadsList = lazy(() => import("./pages/Leads/LeadsList"));
+const SupportInbox = lazy(() => import("./pages/Support/SupportInbox"));
+const LeadDetail = lazy(() => import("./pages/Leads/LeadDetail"));
+const QuotesList = lazy(() => import("./pages/Quotes/QuotesList"));
+const QuoteBuilder = lazy(() => import("./pages/Quotes/QuoteBuilder"));
+const QuoteDetail = lazy(() => import("./pages/Quotes/QuoteDetail"));
+const JobsList = lazy(() => import("./pages/Jobs/JobsList"));
+const JobDetail = lazy(() => import("./pages/Jobs/JobDetail"));
+const FleetManagement = lazy(() => import("./pages/Fleet/FleetManagement"));
+const VehicleDetail = lazy(() => import("./pages/Fleet/VehicleDetail"));
+const TeamManagement = lazy(() => import("./pages/Team/TeamManagement"));
+const StaffDetail = lazy(() => import("./pages/Team/StaffDetail"));
+const InvoicesList = lazy(() => import("./pages/Invoices/InvoicesList"));
+const InvoiceBuilder = lazy(() => import("./pages/Invoices/InvoiceBuilder"));
+const InvoiceView = lazy(() => import("./pages/Invoices/InvoiceView"));
+const BiltiesList = lazy(() => import("./pages/Bilties/BiltiesList"));
+const BiltyBuilder = lazy(() => import("./pages/Bilties/BiltyBuilder"));
+const BiltyView = lazy(() => import("./pages/Bilties/BiltyView"));
+const FinanceDashboard = lazy(() => import("./pages/Finance/FinanceDashboard"));
+const Settings = lazy(() => import("./pages/Settings/Settings"));
 
 const ProtectedRoute = ({ children }) => {
   const { isAuthenticated, loading } = useAuth();
@@ -52,7 +55,7 @@ const AdminPanelRoutes = () => {
   return (
     <Routes>
       {/* Public Login Route */}
-      <Route path="/login" element={<Login />} />
+      <Route path="/login" element={<Suspense fallback={<Loader message="Opening sign in…" />}><Login /></Suspense>} />
 
       {/* Protected Operations Routes */}
       <Route
@@ -63,7 +66,7 @@ const AdminPanelRoutes = () => {
           </ProtectedRoute>
         }
       >
-        <Route index element={<Navigate to="/leads" replace />} />
+        <Route index element={<Dashboard />} />
 
         {/* Leads */}
         <Route path="customers" element={<Customers />} />
@@ -102,6 +105,7 @@ const AdminPanelRoutes = () => {
 
         {/* Settings */}
         <Route path="settings" element={<Settings />} />
+        <Route path="app" element={<AppSettings />} />
 
         <Route path="*" element={<NotFound />} />
       </Route>

@@ -31,6 +31,7 @@ export const baseApiSlice = createApi({
     },
   }),
   tagTypes: [
+    "Support",
     "Settings",
     "AdminProfile",
     "Leads", "Customers",

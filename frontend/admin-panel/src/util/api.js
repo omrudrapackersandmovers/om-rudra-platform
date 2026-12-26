@@ -14,7 +14,7 @@ const getApiBaseUrl = () => {
   return url;
 };
 
-const API_BASE_URL = getApiBaseUrl();
+export const API_BASE_URL = getApiBaseUrl();
 
 export const getAuthToken = () => {
   return localStorage.getItem("admin_token");

@@ -648,7 +648,7 @@ const Login = () => {
             {companyConfig.tagline || "Safer Moves, Brighter Tomorrows"}
           </h3>
           <p className="text-xs text-rose-100/80 max-w-sm mx-auto leading-relaxed">
-            Serving Bihar, Jharkhand & Pan-India relocations with verified staff and transparent rates.
+            Manage enquiries, quotes, bookings and moving documents in one workspace.
           </p>
         </div>
       </div>
@@ -657,7 +657,7 @@ const Login = () => {
       <div className="flex items-center justify-between z-10 text-[11px] text-rose-100/80 border-t border-white/10 pt-4">
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-3.5 h-3.5 text-rose-300" />
-          <span>Govt & IBA Approved Mover</span>
+          <span>Om Rudra operations</span>
         </div>
         <div className="flex items-center gap-2.5 font-medium text-slate-300">
           <span>Patna</span>

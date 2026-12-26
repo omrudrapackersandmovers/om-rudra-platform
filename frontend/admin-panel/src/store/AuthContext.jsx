@@ -1,5 +1,8 @@
 import React, { createContext, useContext, useState, useEffect } from "react";
 import { api, getAuthToken, setAuthToken } from "../util/api";
+import { detachPushOnLogout } from "../pwa/pushClient";
+import store from "./index";
+import { baseApiSlice } from "./apiSlices/baseApiSlice";
 
 const AuthContext = createContext(null);
 
@@ -24,7 +27,9 @@ export const AuthProvider = ({ children }) => {
       }
     } catch (err) {
       console.warn("Auth check failed:", err);
-      logout();
+      // A temporary offline launch must not erase the session or device opt-in.
+      // The API still validates every protected request after reconnection.
+      if (navigator.onLine && !(err instanceof TypeError)) logout();
     } finally {
       setLoading(false);
     }
@@ -75,9 +80,12 @@ export const AuthProvider = ({ children }) => {
   };
 
   const logout = () => {
+    const previousToken = getAuthToken();
+    if (previousToken) void detachPushOnLogout(previousToken);
     setAuthToken(null);
     setTokenState(null);
     setAdmin(null);
+    store.dispatch(baseApiSlice.util.resetApiState());
   };
 
   return (

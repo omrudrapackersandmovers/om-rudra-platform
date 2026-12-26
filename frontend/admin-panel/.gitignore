@@ -8,6 +8,8 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+.pwa-preview
+.lint-pwa-review.json
 dist
 dist-ssr
 *.local

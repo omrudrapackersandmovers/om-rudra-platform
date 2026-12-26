@@ -1,4 +1,75 @@
 @import "tailwindcss";
+
+/* Installed app surfaces keep the familiar red dispatch brand. */
+@media screen {
+  html, body, #root { min-height: 100%; }
+  body { overscroll-behavior-y: none; }
+  .admin-content { overscroll-behavior-y: contain; -webkit-overflow-scrolling: touch; scroll-padding-block: 1rem; }
+  .admin-app-alert-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: #b51b35; background: white; box-shadow: 0 1px 3px #24131a0d; }
+  .app-status-strip { position: relative; z-index: 20; display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; padding: .7rem 1rem; margin: .5rem 1rem; border: 1px solid #f6d3a0; border-radius: 12px; background: #fff7e8; color: #785014; font-size: 12px; }
+  .app-status-strip svg { flex-shrink: 0; }
+  .app-status-strip a, .app-status-strip button { margin-left: auto; min-height: 32px; font-weight: 700; text-decoration: underline; cursor: pointer; }
+  .app-setting-card { background: white; border: 1px solid #e7e3e6; border-radius: 22px; padding: clamp(20px,4vw,32px); max-width: 780px; box-shadow: 0 8px 24px #34132304; }
+  .app-card-heading { display: flex; align-items: flex-start; gap: 14px; flex-wrap: wrap; }
+  .app-card-heading > div:nth-child(2) { flex: 1; min-width: 145px; }
+  .app-card-heading h2 { font-size: 17px; font-weight: 750; letter-spacing: -.02em; color: #172033; }
+  .app-card-heading p { font-size: 12px; line-height: 1.6; color: #647084; margin-top: 5px; }
+  .app-feature-icon { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 14px; color: #b51b35; background: #fff1f3; flex-shrink: 0; }
+  .app-state-pill { display: inline-flex; border: 1px solid #e4e6eb; background: #f8f9fb; border-radius: 999px; padding: 6px 10px; color: #627086; font-size: 10px; font-weight: 700; white-space: nowrap; }
+  .app-state-pill.is-on { color: #146443; background: #edf9f1; border-color: #cce9d7; }
+  .app-install-preview { display: flex; gap: 16px; align-items: center; margin: 24px 0; padding: 20px; border: 1px solid #f4e7eb; border-radius: 18px; background: linear-gradient(120deg,#fff8fa,#f6f8fc); }
+  .app-install-preview img { border-radius: 16px; box-shadow: 0 4px 12px #6b213018; }
+  .app-install-preview strong { display: block; font-size: 15px; color: #172033; }
+  .app-install-preview p { margin-top: 5px; color: #647084; font-size: 11px; }
+  .app-install-arrow { font-size: 24px; color: #b51b35; margin-left: auto; }
+  .app-install-instructions { border-left: 3px solid #b51b35; padding: 2px 0 2px 14px; }
+  .app-install-instructions strong { font-size: 13px; }
+  .app-install-instructions p { font-size: 12px; color: #647084; line-height: 1.8; margin-top: 5px; }
+  .app-primary-button, .app-secondary-button, .app-text-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 11px 18px; border-radius: 13px; font-size: 12px; font-weight: 700; cursor: pointer; transition: background-color 150ms; }
+  .app-primary-button { color: white; background: #b51b35; border: 1px solid #b51b35; }
+  .app-primary-button:hover { background: #96162c; }
+  .app-secondary-button { color: #354157; border: 1px solid #dce1e9; background: white; }
+  .app-secondary-button:hover { background: #f6f8fc; }
+  .app-text-button { color: #647084; padding-inline: 8px; }
+  :is(.app-primary-button,.app-secondary-button,.app-text-button):disabled { opacity: .5; cursor: not-allowed; }
+  :is(.app-primary-button,.app-secondary-button,.app-text-button,.admin-app-alert-button):focus-visible { outline: 2px solid #b51b35; outline-offset: 3px; }
+  .app-alert-preview { display: flex; align-items: flex-start; gap: 10px; margin: 24px 0 12px; padding: 16px; border-radius: 16px; background: #f4f6f9; border: 1px solid #e6eaf0; }
+  .app-alert-logo { display: grid; place-items: center; background: white; width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0; }
+  .app-alert-source { font-size: 9px; letter-spacing: .06em; color: #788397; }
+  .app-alert-source span { text-transform: none; margin-left: 12px; }
+  .app-alert-preview strong { display: block; font-size: 13px; color: #172033; margin-top: 5px; }
+  .app-alert-preview div > p:last-child { font-size: 12px; margin-top: 4px; color: #647084; }
+  .app-preference-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 76px; padding-block: 14px; cursor: pointer; }
+  .app-preference-row strong { display: block; font-size: 13px; color: #26334a; }
+  .app-preference-row small { display: block; font-size: 11px; color: #788397; margin-top: 5px; line-height: 1.6; }
+  .app-preference-row input { accent-color: #b51b35; width: 24px; height: 24px; flex-shrink: 0; cursor: pointer; }
+  .app-help { display: flex; align-items: flex-start; gap: 8px; font-size: 11px; line-height: 1.7; color: #647084; margin-top: 16px; }
+  .app-help svg { flex-shrink: 0; margin-top: 1px; color: #27845d; }
+  .app-notice { margin-top: 20px; border-radius: 12px; background: #f8f4ed; color: #795b30; padding: 14px; font-size: 12px; line-height: 1.7; }
+  .app-success, .app-error { padding: 14px 18px; border-radius: 13px; font-size: 12px; max-width: 780px; line-height: 1.7; }
+  .app-success { color: #17613e; background: #edf9f1; border: 1px solid #cce9d7; }
+  .app-error { color: #9d233c; background: #fff1f3; border: 1px solid #facad4; }
+  [data-theme="dark"] .app-setting-card { background: #141c2a; border-color: #2b3546; }
+  [data-theme="dark"] :is(.app-card-heading h2,.app-install-preview strong,.app-alert-preview strong,.app-preference-row strong) { color: #e7ecf4; }
+  [data-theme="dark"] :is(.app-card-heading p,.app-install-preview p,.app-install-instructions p,.app-help,.app-preference-row small) { color: #a0adbf; }
+  [data-theme="dark"] :is(.app-install-preview,.app-alert-preview) { background: #1d2738; border-color: #354056; }
+  [data-theme="dark"] :is(.app-secondary-button,.admin-app-alert-button) { background: #1b2535; color: #f99aae; border-color: #354056; }
+  [data-theme="dark"] .app-notice { background: #322b20; color: #e0c28a; }
+  @media (max-width: 767px) {
+    .admin-app-header { padding-top: max(env(safe-area-inset-top),12px); padding-bottom: 12px; background: #fffdfdf0; border-bottom: 1px solid #ece5e9; backdrop-filter: blur(18px); }
+    .admin-app-header > div { flex-wrap: nowrap; gap: 8px; }
+    .admin-app-header button { min-width: 40px; min-height: 40px; }
+    .admin-app-header [role="img"] { display: none; }
+    .admin-content { padding-bottom: calc(90px + env(safe-area-inset-bottom)); padding-left: max(12px,env(safe-area-inset-left)); padding-right: max(12px,env(safe-area-inset-right)); }
+    .admin-bottom-nav a, .admin-bottom-nav button { min-height: 56px; touch-action: manipulation; }
+    [data-theme="dark"] .admin-app-header { background: #141c2af0; border-color: #2b3546; }
+    .app-state-pill { margin-left: 60px; margin-top: -4px; }
+    .app-install-preview { padding: 16px; gap: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .admin-shell *, .admin-shell *::before, .admin-shell *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
 @custom-variant dark {
   @media screen {
     &:where([data-theme="dark"], [data-theme="dark"] *) { @slot; }
