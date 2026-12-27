@@ -248,7 +248,15 @@ Thank you for choosing ${company.name || "Om Rudra Packers and Movers"}!`;
           <img
             src={company.logo?.print || "/brand/lockup-red-1080.png"}
             alt={company.name || "Company Logo"}
-            className="h-16 sm:h-20 w-auto object-contain max-w-64 drop-shadow-xs"
+            className="h-16 sm:h-20 w-auto object-contain max-w-64 drop-shadow-xs dark:hidden print:block"
+            onError={(e) => {
+              e.currentTarget.style.display = "none";
+            }}
+          />
+          <img
+            src={company.logo?.reverse || "/brand/lockup-reverse.svg"}
+            alt={company.name || "Company Logo"}
+            className="hidden dark:block print:hidden h-16 sm:h-20 w-auto object-contain max-w-64 drop-shadow-xs"
             onError={(e) => {
               e.currentTarget.style.display = "none";
             }}

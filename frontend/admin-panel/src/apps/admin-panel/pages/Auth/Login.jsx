@@ -265,7 +265,12 @@ const Login = () => {
             <img
               src={companyConfig.logo.primary}
               alt={companyConfig.name}
-              className="h-10 sm:h-12 w-auto object-contain"
+              className="h-10 sm:h-12 w-auto object-contain dark:hidden"
+            />
+            <img
+              src={companyConfig.logo.reverse}
+              alt={companyConfig.name}
+              className="hidden dark:block h-10 sm:h-12 w-auto object-contain"
             />
           </div>
         </div>
