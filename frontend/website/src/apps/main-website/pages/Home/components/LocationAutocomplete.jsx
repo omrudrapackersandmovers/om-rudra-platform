@@ -28,6 +28,7 @@ export default function LocationAutocomplete({
   onDetectLocation,
   isDetecting = false,
   headerAction,
+  bare = false,
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [highlightIndex, setHighlightIndex] = useState(-1);
@@ -142,14 +143,14 @@ export default function LocationAutocomplete({
   };
 
   return (
-    <div ref={wrapperRef} className="relative flex flex-col gap-2">
+    <div ref={wrapperRef} className={`relative flex flex-col ${bare ? "" : "gap-2"}`}>
       {/* Label and Quick Action */}
-      <div className="flex items-center justify-between">
+      <div className={bare ? "sr-only" : "flex items-center justify-between"}>
         <label htmlFor={id} className="text-sm font-semibold text-text tracking-wide">
           {label} {required && <span className="text-danger" aria-hidden="true">*</span>}
         </label>
 
-        {isOrigin && onDetectLocation && (
+        {!bare && isOrigin && onDetectLocation && (
           <button
             type="button"
             onClick={onDetectLocation}
@@ -165,7 +166,7 @@ export default function LocationAutocomplete({
             <span>{isDetecting ? "Detecting..." : "Auto-detect"}</span>
           </button>
         )}
-        {headerAction}
+        {!bare && headerAction}
       </div>
 
       {/* Input container */}
@@ -197,11 +198,17 @@ export default function LocationAutocomplete({
           aria-expanded={isOpen}
           aria-autocomplete="list"
           aria-controls={`${id}-listbox`}
-          className={`w-full pl-10 pr-9 py-3.5 text-[0.95rem] text-text bg-background border rounded-[var(--radius-md)] placeholder:text-text-muted transition-all duration-150 ${
-            error
-              ? "border-danger ring-4 ring-danger/10"
-              : "border-border hover:border-text-muted/60 focus:border-primary focus:ring-4 focus:ring-primary/10"
-          }`}
+          className={
+            bare
+              ? `w-full h-13 pl-10 pr-8 text-[0.95rem] font-medium text-text bg-transparent rounded-xl placeholder:text-text-muted/85 focus:outline-none focus:bg-surface/60 transition-colors ${
+                  error ? "ring-2 ring-danger/40" : ""
+                }`
+              : `w-full pl-10 pr-9 py-3.5 text-[0.95rem] text-text bg-background border rounded-[var(--radius-md)] placeholder:text-text-muted transition-all duration-150 ${
+                  error
+                    ? "border-danger ring-4 ring-danger/10"
+                    : "border-border hover:border-text-muted/60 focus:border-primary focus:ring-4 focus:ring-primary/10"
+                }`
+          }
         />
 
         {value && (

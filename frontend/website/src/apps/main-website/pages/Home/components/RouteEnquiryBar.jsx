@@ -138,15 +138,73 @@ export default function RouteEnquiryBar({ defaultService = "Home shifting" }) {
 
   return (
     <>
-      <div id="quote-form-section" className="relative z-40 px-4 sm:px-6 lg:px-8 pb-10 sm:pb-12 lg:pb-14 scroll-mt-4" aria-label="Start your moving enquiry">
-        <form onSubmit={continueEnquiry} noValidate className="max-w-6xl mx-auto rounded-lg bg-background border border-border shadow-card p-4 sm:p-5 grid lg:grid-cols-[1fr_auto_1fr_0.85fr_auto] gap-3 lg:gap-4 items-start">
-          <LocationAutocomplete id="route-pickup" name="movingFrom" label="Moving from" value={form.movingFrom} onChange={(value) => update("movingFrom",value)} placeholder="Pickup city or area" error={errors.movingFrom} required />
-          <button type="button" onClick={() => { setForm((prev) => ({ ...prev, movingFrom: prev.movingTo, movingTo: prev.movingFrom })); setErrors({}); }} className="hidden lg:flex mt-8 min-h-11 w-11 items-center justify-center text-text-muted hover:text-primary rounded-md" aria-label="Swap pickup and destination"><ArrowLeftRight size={18} /></button>
-          <LocationAutocomplete id="route-destination" name="movingTo" label="Moving to" value={form.movingTo} onChange={(value) => update("movingTo",value)} placeholder="Destination city or area" error={errors.movingTo} required />
-          <CustomSelect id="route-service" label="What are you moving?" value={form.service} onChange={(value) => update("service", value)} options={services} placeholder="Select a moving service" />
-          <button type="submit" className="lg:mt-7 min-h-[50px] px-6 rounded-md bg-accent hover:bg-primary text-white text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors">Continue<ArrowRight size={18} aria-hidden="true" /></button>
-          <p className="lg:col-span-5 text-xs text-text-muted">Step 1 of 2  /  Your route first. Contact details next.</p>
+      <div id="quote-form-section" className="relative z-40 px-4 sm:px-6 lg:px-8 pb-12 sm:pb-16 lg:pb-20 scroll-mt-4" aria-label="Start your moving enquiry">
+        <form
+          onSubmit={continueEnquiry}
+          noValidate
+          className="max-w-5xl mx-auto rounded-2xl bg-white text-text shadow-[0_20px_50px_rgba(0,0,0,0.32)] border border-white/80 p-2 sm:p-2.5 grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr_0.9fr_auto] gap-1.5 lg:gap-0 items-center"
+        >
+          <div className="lg:pr-2">
+            <LocationAutocomplete
+              id="route-pickup"
+              name="movingFrom"
+              label="Moving from"
+              value={form.movingFrom}
+              onChange={(value) => update("movingFrom", value)}
+              placeholder="Moving from? (e.g. Patna)"
+              error={errors.movingFrom}
+              required
+              bare
+            />
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              setForm((prev) => ({ ...prev, movingFrom: prev.movingTo, movingTo: prev.movingFrom }));
+              setErrors({});
+            }}
+            className="hidden lg:flex h-9 w-9 mx-1 items-center justify-center text-text-muted hover:text-primary hover:bg-surface rounded-full border border-border/70 transition-colors cursor-pointer"
+            aria-label="Swap pickup and destination"
+          >
+            <ArrowLeftRight size={15} />
+          </button>
+          <div className="border-t border-border/60 lg:border-t-0 lg:border-l lg:border-border/70 pt-1.5 lg:pt-0 lg:px-2">
+            <LocationAutocomplete
+              id="route-destination"
+              name="movingTo"
+              label="Moving to"
+              value={form.movingTo}
+              onChange={(value) => update("movingTo", value)}
+              placeholder="Moving to? (e.g. Delhi, Ranchi)"
+              error={errors.movingTo}
+              required
+              bare
+            />
+          </div>
+          <div className="border-t border-border/60 lg:border-t-0 lg:border-l lg:border-border/70 pt-1.5 lg:pt-0 lg:px-2">
+            <CustomSelect
+              id="route-service"
+              label="What are you moving?"
+              value={form.service}
+              onChange={(value) => update("service", value)}
+              options={services}
+              placeholder="Select service"
+              bare
+            />
+          </div>
+          <button
+            type="submit"
+            className="w-full lg:w-auto min-h-[52px] px-7 rounded-xl bg-accent hover:bg-primary text-white text-sm sm:text-base font-bold inline-flex items-center justify-center gap-2 transition-colors cursor-pointer shrink-0 lg:ml-1.5 shadow-sm"
+          >
+            Get Quote
+            <ArrowRight size={18} aria-hidden="true" />
+          </button>
         </form>
+        {(errors.movingFrom || errors.movingTo) && (
+          <p className="max-w-5xl mx-auto mt-2 text-center text-xs sm:text-sm font-medium text-white bg-black/55 backdrop-blur-xs rounded-lg px-3 py-1.5 w-fit" role="alert">
+            {errors.movingFrom || errors.movingTo}
+          </p>
+        )}
       </div>
       <dialog ref={dialogRef} data-lenis-prevent aria-modal="true" onClose={() => setDetailsOpen(false)} aria-labelledby="enquiry-heading" onCancel={(event) => { if (submittingRef.current) event.preventDefault(); }} className="enquiry-dialog m-auto w-[calc(100%_-_2rem)] max-w-2xl max-h-[90dvh] overflow-y-auto overscroll-contain rounded-lg bg-background p-0 text-text border border-border shadow-card">
         <div className="p-5 sm:p-8">

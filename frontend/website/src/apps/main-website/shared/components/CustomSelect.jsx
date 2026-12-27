@@ -16,6 +16,7 @@ const CustomSelect = ({
   placeholder = "Select an option",
   error,
   required = false,
+  bare = false,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [focusedIndex, setFocusedIndex] = useState(-1);
@@ -79,13 +80,12 @@ const CustomSelect = ({
   };
 
   return (
-    <div className="relative flex flex-col gap-2" ref={containerRef}>
+    <div className={`relative flex flex-col ${bare ? "" : "gap-2"}`} ref={containerRef}>
       {label && (
         <label
           id={`${id}-label`}
           htmlFor={id}
-          className="text-sm font-semibold text-text tracking-wide flex items-center justify-between"
-
+          className={bare ? "sr-only" : "text-sm font-semibold text-text tracking-wide flex items-center justify-between"}
         >
           <span>
             {label} {required && <span className="text-danger ml-0.5" aria-hidden="true">*</span>}
@@ -108,13 +108,19 @@ const CustomSelect = ({
         aria-haspopup="listbox"
         aria-expanded={isOpen}
         aria-labelledby={label ? `${id}-label ${id}-value` : undefined}
-        className={`w-full flex items-center justify-between px-4 py-3.5 text-left bg-background rounded-[var(--radius-md)] border transition-all duration-150 cursor-pointer select-none text-[0.95rem] ${
-          error
-            ? "border-danger ring-4 ring-danger/10"
-            : isOpen
-            ? "border-primary ring-4 ring-primary/10 shadow-sm"
-            : "border-border hover:border-text-muted/60"
-        }`}
+        className={
+          bare
+            ? `w-full h-13 flex items-center justify-between px-4 text-left bg-transparent rounded-xl transition-colors cursor-pointer select-none text-[0.95rem] hover:bg-surface/60 focus:outline-none focus:bg-surface/60 ${
+                error ? "ring-2 ring-danger/40" : ""
+              }`
+            : `w-full flex items-center justify-between px-4 py-3.5 text-left bg-background rounded-[var(--radius-md)] border transition-all duration-150 cursor-pointer select-none text-[0.95rem] ${
+                error
+                  ? "border-danger ring-4 ring-danger/10"
+                  : isOpen
+                  ? "border-primary ring-4 ring-primary/10 shadow-sm"
+                  : "border-border hover:border-text-muted/60"
+              }`
+        }
       >
         <span id={`${id}-value`} className={`block truncate ${value ? "text-text font-medium" : "text-text-muted"}`}>
           {value || placeholder}
